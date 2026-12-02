@@ -194,6 +194,7 @@
   <ItemGroup>
     <ClInclude Include="2.bsearch.h" />
     <ClInclude Include="3.gcd_lcm.h" />
+    <ClInclude Include="HuffmanCoding.h" />
     <ClInclude Include="map.c" />
     <ClInclude Include="priority_queue.c" />
     <ClInclude Include="1.sort.h" />

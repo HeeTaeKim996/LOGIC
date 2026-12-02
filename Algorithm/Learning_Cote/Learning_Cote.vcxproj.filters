@@ -301,5 +301,8 @@
     <ClInclude Include="3.gcd_lcm.h">
       <Filter>Source Files\C\2.includes</Filter>
     </ClInclude>
+    <ClInclude Include="HuffmanCoding.h">
+      <Filter>Source Files\C</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

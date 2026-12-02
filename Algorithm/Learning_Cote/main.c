@@ -5,6 +5,7 @@
 //#include "map.h"
 //#include "priority_queue.h"
 #include "1.sort.h"
+#include "HuffmanCoding.h"
 
 
 int main()
@@ -13,7 +14,8 @@ int main()
 	//test_set();
 	//test_map();
 	//test_pq();
-	test_sort();
+	//test_sort();
+	test_huffmanCoding();
 
 	return 1;
 }
