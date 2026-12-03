@@ -17,6 +17,7 @@
 
 #endif
 
+using namespace std;
 
 class StringMatch
 {

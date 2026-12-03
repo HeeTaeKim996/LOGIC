@@ -5,14 +5,8 @@
       <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
       <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
     </Filter>
-    <Filter Include="Source Files\001.Search">
-      <UniqueIdentifier>{61d608d0-217f-4f07-aeb1-a5d5af10cb97}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source Files\002.Sort">
       <UniqueIdentifier>{50cd0992-dc01-4e4d-80cb-8d482f56dc4a}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source Files\000.Array">
-      <UniqueIdentifier>{8c69986c-eb85-43f9-b797-53d84d13f1d0}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files\003.StringMatch">
       <UniqueIdentifier>{35f58b4e-3be3-4cff-a2ae-7cbfa09b461f}</UniqueIdentifier>
@@ -26,25 +20,19 @@
     <Filter Include="Source Files\999.ETC">
       <UniqueIdentifier>{85c739d9-2b30-4245-bca7-a0c03282f873}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\Deprecated">
+      <UniqueIdentifier>{8c69986c-eb85-43f9-b797-53d84d13f1d0}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="main.cpp">
+    <ClCompile Include="main.c">
       <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Search.cpp">
-      <Filter>Source Files\001.Search</Filter>
-    </ClCompile>
-    <ClCompile Include="pch.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="Sort.cpp">
-      <Filter>Source Files\002.Sort</Filter>
     </ClCompile>
     <ClCompile Include="FixedArray.cpp">
-      <Filter>Source Files\000.Array</Filter>
+      <Filter>Source Files\Deprecated</Filter>
     </ClCompile>
     <ClCompile Include="Array.cpp">
-      <Filter>Source Files\000.Array</Filter>
+      <Filter>Source Files\Deprecated</Filter>
     </ClCompile>
     <ClCompile Include="3.1.StringMatch.cpp">
       <Filter>Source Files\003.StringMatch</Filter>
@@ -52,22 +40,16 @@
     <ClCompile Include="3.2.Trie.cpp">
       <Filter>Source Files\003.StringMatch</Filter>
     </ClCompile>
+    <ClCompile Include="Sort.c">
+      <Filter>Source Files\002.Sort</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Search.h">
-      <Filter>Source Files\001.Search</Filter>
-    </ClInclude>
-    <ClInclude Include="pch.h">
-      <Filter>Source Files</Filter>
-    </ClInclude>
-    <ClInclude Include="Sort.h">
-      <Filter>Source Files\002.Sort</Filter>
-    </ClInclude>
     <ClInclude Include="FixedArray.h">
-      <Filter>Source Files\000.Array</Filter>
+      <Filter>Source Files\Deprecated</Filter>
     </ClInclude>
     <ClInclude Include="Array.h">
-      <Filter>Source Files\000.Array</Filter>
+      <Filter>Source Files\Deprecated</Filter>
     </ClInclude>
     <ClInclude Include="3.1.StringMatch.h">
       <Filter>Source Files\003.StringMatch</Filter>
@@ -95,6 +77,9 @@
     </ClInclude>
     <ClInclude Include="2.EuclidianAlgorithms.h">
       <Filter>Source Files\999.ETC</Filter>
+    </ClInclude>
+    <ClInclude Include="Sort.h">
+      <Filter>Source Files\002.Sort</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

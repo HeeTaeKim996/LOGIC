@@ -15,7 +15,7 @@
 #define STRING string
 #endif
 
-
+using namespace std;
 
 class Trie
 {

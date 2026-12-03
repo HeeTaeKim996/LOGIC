@@ -45,34 +45,40 @@ void threeSort(T* a, T* b, T* c)
 	if (cmp(a, b) > 0) swap(a, b);
 }
 
-void partition(T* offset, int left, int right)
+void partition(T* arr, int left, int right)
 {
 	int mid = (left + right) / 2;
+	if (left == mid)
+	{
+		if (cmp(&arr[left], &arr[right]) > 0)
+			swap(&arr[left], &arr[right]);
+		return;
+	}
 
-	threeSort(&offset[left], &offset[mid], &offset[right]);
+	threeSort(&arr[left], &arr[mid], &arr[right]);
 
-	T x = offset[mid];
+	T x = arr[mid];
 
-	swap(&offset[mid], &offset[right - 1]);
+	swap(&arr[mid], &arr[right - 1]);
 
 	int pl = left + 1;
 	int pr = right - 2;
 
 	do
 	{
-		while (cmp(&offset[pl], &x) < 0) pl++;
-		while (cmp(&offset[pr], &x) > 0) pr--;
+		while (cmp(&arr[pl], &x) < 0) pl++;
+		while (cmp(&arr[pr], &x) > 0) pr--;
 
 		if (pl <= pr)
 		{
-			swap(&offset[pl], &offset[pr]);
+			swap(&arr[pl], &arr[pr]);
 			pl++;
 			pr--;
 		}
 	} while (pl <= pr);
 
-	if (left < pr) partition(offset, left, pr);
-	if (pl < right) partition(offset, pl, right);
+	if (left < pr) partition(arr, left, pr);
+	if (pl < right) partition(arr, pl, right);
 }
 
 

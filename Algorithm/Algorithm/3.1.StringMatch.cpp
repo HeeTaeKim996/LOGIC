@@ -1,4 +1,3 @@
-#include "pch.h"
 #include "3.1.StringMatch.h"
 #include <functional>
 #include "Array.h"
