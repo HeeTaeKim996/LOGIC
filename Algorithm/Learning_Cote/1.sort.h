@@ -31,60 +31,55 @@ int cmp(T* a,  T* b)
 		 불안정정렬 - 퀵정렬
 		 (qsort로 대체 가능)
 --------------------------------*/
-void swap(T* a, T* b)
+static void swap(T* a, T* b)
 {
 	T t = *a;
 	*a = *b;
 	*b = t;
 }
 
-void threeSort(T* a, T* b, T* c)
+static void threeSort(T* a, T* b, T* c)
 {
 	if (cmp(a, b) > 0) swap(a, b);
 	if (cmp(b, c) > 0) swap(b, c);
 	if (cmp(a, b) > 0) swap(a, b);
 }
 
-void partition(T* arr, int left, int right)
+
+static void _qsort(T* arr, int left, int right)
 {
 	int mid = (left + right) / 2;
-	if (left == mid)
-	{
-		if (cmp(&arr[left], &arr[right]) > 0)
-			swap(&arr[left], &arr[right]);
-		return;
-	}
 
 	threeSort(&arr[left], &arr[mid], &arr[right]);
+	if (right - left < 3) return;
 
 	T x = arr[mid];
-
 	swap(&arr[mid], &arr[right - 1]);
 
 	int pl = left + 1;
 	int pr = right - 2;
 
-	do
+	while (1)
 	{
 		while (cmp(&arr[pl], &x) < 0) pl++;
 		while (cmp(&arr[pr], &x) > 0) pr--;
 
-		if (pl <= pr)
-		{
-			swap(&arr[pl], &arr[pr]);
-			pl++;
-			pr--;
-		}
-	} while (pl <= pr);
+		if (pl > pr) break;
 
-	if (left < pr) partition(arr, left, pr);
-	if (pl < right) partition(arr, pl, right);
+		swap(&arr[pl], &arr[pr]);
+
+
+		pl++;
+		pr--;
+	}
+
+	if (left < pr) _qsort(arr, left, pr);
+	if (pl < right) _qsort(arr, pl, right);
 }
 
-
-void quickSort(T* offset, int n)
+void quickSort(T* arr, int n)
 {
-	partition(offset, 0, n - 1);
+	_qsort(arr, 0, n - 1);
 }
 
 

@@ -198,6 +198,58 @@ void shellSort(T* arr, int n)
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #if 0
 // V1
 // ■ 이해 정리
@@ -223,7 +275,7 @@ void shellSort(T* arr, int n)
 //
 //	 □ 파티션 중 mid 가 극단값일 때
 //		- mid가 left에 위치하게 될 극단값이라 하자. 
-//		  첫 회전에서 pl 은 무조건 compare(pl, x) > 0 이므로, pl 은 left 에 고정됨
+//		  첫 회전에서 pl 은 무조건 compare(pl, x) >= 0 이므로, pl 은 left 에 고정됨
 //		  첫 회전에서 pr 은 무조건 compare(pr, x) < 0 이므로, pr 은 mid 까지 내려옴
 //		-> swap(left, mid) 로 하여, mid 가 left에 위치하게 됨
 //		-> pl ++ 로 pl == left + 1, pr-- 로 pr = mid - 1
@@ -237,18 +289,18 @@ static void _qsort(T* arr, int left, int right)
 	int pl = left;
 	int pr = right;
 	T x = arr[(left + right) / 2];
-	do
-	{
-		while (cmp(&arr[pl], &x) < 0)pl++;
-		while (cmp(&arr[pr], &x) > 0)pr--;
 
-		if (pl <= pr)
-		{
-			swap(&arr[pl], &arr[pr]);
-			pl++;
-			pr--;
-		}
-	} while (pl <= pr);
+	while(1)
+	{
+		while (cmp(&arr[pl], &x) < 0) ++pl;
+		while (cmp(&arr[pr], &x) > 0) --pr;
+
+		if (pl > pr) break;
+
+		swap(&arr[pl], &arr[pr]);
+		++pl;
+		--pr;
+	};
 
 	if (left < pr) _qsort(arr, left, pr);
 	if (pl < right) _qsort(arr, pl, right);
@@ -258,9 +310,7 @@ void quickSort(T* arr, int n)
 {
 	_qsort(arr, 0, n - 1);
 }
-#else
-
-
+#elif 0 // V2 (성능 제일 좋음)
 // ■ 이해 정리
 	// □ threeSort 의 필요성
 	// 앞선 V1 은 mid 가 left 또는 right 값이면, 한 파티션은 단일값, 나머지 한 파티션은 그 외 값들로 재귀호출 된다.
@@ -289,7 +339,7 @@ void quickSort(T* arr, int n)
 	// ==> 위 두 방법을 사용시, left, right, right-1 를 정렬 검수에서 제외할 수 있기에 효율이 향상된다
 
 
-void threeSort(T* a, T* b, T* c)
+static void threeSort(T* a, T* b, T* c)
 {
 	if (cmp(a, b) > 0) swap(a, b);
 	if (cmp(b, c) > 0) swap(b, c);
@@ -301,37 +351,29 @@ static void _qsort(T* arr, int left, int right)
 {
 	int mid = (left + right) / 2;
 
-	if (left == mid)
-	{
-		if (cmp(&arr[left], &arr[right]) > 0)
-			swap(&arr[left], &arr[right]);
-		return;
-	}
-
 	threeSort(&arr[left], &arr[mid], &arr[right]);
+	if (right - left < 3) return;
 
 	T x = arr[mid];
-
 	swap(&arr[mid], &arr[right - 1]);
 
-	int pl = left + 1; // left 는 threeSort 에서 정렬됐기에 정렬 불필요
-	int pr = right - 2; // right 는 threeSort 에서, right - 1 은 SWAP(mid, right - 1) 에서 정렬됐기에 불필요
+	int pl = left + 1;  
+	int pr = right - 2;
 
-	do
+	while (1)
 	{
 		while (cmp(&arr[pl], &x) < 0) pl++;
 		while (cmp(&arr[pr], &x) > 0) pr--;
 
-		if (pl <= pr)
-		{
-			swap(&arr[pl], &arr[pr]);
-			pl++;
-			pr--;
-		}
-	} while (pl <= pr);
+		if (pl > pr) break;
 
-	if (left < pr) _qsort(arr, left, pr);
-	if (pl < right) _qsort(arr, pl, right);
+		swap(&arr[pl], &arr[pr]);
+		++pl;
+		--pr;
+	}
+
+	if(left < pr) _qsort(arr, left, pr);
+	if(pl < right) _qsort(arr, pl, right);
 }
 
 void quickSort(T* arr, int n)
@@ -339,7 +381,178 @@ void quickSort(T* arr, int n)
 	_qsort(arr, 0, n - 1);
 }
 
+#elif 0 // V3 (성능 좋음)
+/*
+	mid 를 right - 1로 빼두고, mid 기준으로 정렬.
+
+	while 정렬이 끝나면,
+	pl 이하는 mid 와 작거나 같고, pl 이상은 mid 와 크거나 같다
+	따라서 swap(pl, mid) 를 하면,
+	left ~ pl - 1 은 모두 pl(전 right) 와 작거나 같다.
+	pl + 1 ~ right 는 모두 pl(전 right) 와 크거나 같다.
+
+	따라서 이 버전에서는 pl(mid) 을 확정적으로 제외하고 정렬이 가능한 장점이 있다
+	
+	※ 다만 while 끝난 후 스왑이 한번 더 확정되기에, V2 가 성능이 근소하게 좋다 함
+*/
+
+static void threeSort(T* a, T* b, T* c)
+{
+	if (cmp(a, b) > 0) swap(a, b);
+	if (cmp(b, c) > 0) swap(b, c);
+	if (cmp(a, b) > 0) swap(a, b);
+}
+static void _qsort(T* arr, int left, int right)
+{
+	if (left >= right) return;
+
+	int mid = (left + right) / 2;
+
+	threeSort(&arr[left], &arr[mid], &arr[right]);
+	if (right - left < 3) return;
+
+	T x = arr[mid];
+	swap(&arr[mid], &arr[right - 1]);
+
+	int pl = left + 1;
+	int pr = right - 2;
+
+	while (1)
+	{
+		while (cmp(&arr[pl], &x) < 0) ++pl;
+		while (cmp(&arr[pr], &x) > 0) --pr;
+
+		if (pl > pr) break;
+
+		swap(&arr[pl], &arr[pr]);
+		++pl;
+		--pr;
+	}
+
+	swap(&arr[pl], &arr[right - 1]);
+
+	_qsort(arr, left, pl - 1);
+	_qsort(arr, pl + 1, right);
+}
+void quickSort(T* arr, int n)
+{
+	_qsort(arr, 0, n - 1);
+}
+
+
+
+#elif 1 // V4 
+// V3 의 안좋은 버전이다. 시험에 이버전으로 나온 적이 있어서 적어놓음
+
+/* ※ while 문 내 pl <= pr
+
+	위 V1, V2, V3 의 경우 while 문 내에 pl <= pr 검사가 없어도 된다.
+
+	v1 의 경우, V1 의 주석 극단값에서 설명했듯, mid 가 pl ~ pr 내에 위치하기에, 
+	pl, pr 의 상하한 위치가 한정되므로 문제 없다
+
+	v2, v3 의 경우, 삼중정렬로 left, mid, right 가 정렬된다. mid인 x를 기준으로 검사하기에, 
+	left 는 mid보다 무조건 작거나 같고, right 는 mid보다 크거나 같다.
+	따라서 pl, pr 이 ++ -- 로 처음 pl ~ pr 의 위치를 벗어나도, left, right 가 초과하여 이동하는 것을 방지한다
+
+	반면 v4 의 경우 mid 가 right 로 빠지면서도, 삼중정렬을 하지 않기에 pr 이 left 를 초과하여 무한히 -- 될 수 있다.
+	따라서 while 문 내에 pl <= pr 이 있어야 한다
+*/
+
+
+
+static void _qsort(T* arr, int left, int right)
+{
+	if (left >= right) return;
+
+	int x = arr[right];
+	
+	int pl = left;
+	int pr = right - 1;
+
+	while (1)
+	{
+		while (pl <= pr && cmp(&arr[pl], &x) < 0) ++pl;
+		while (pl <= pr && cmp(&arr[pr], &x) > 0) --pr;
+
+		if (pl > pr) break;
+
+		swap(&arr[pl], &arr[pr]);
+		++pl;
+		--pr;
+	}
+
+	swap(&arr[pl], &arr[right]);
+
+	_qsort(arr, left, pl - 1);
+	_qsort(arr, pl + 1, right);
+}
+void quickSort(T* arr, int n)
+{
+	_qsort(arr, 0, n - 1);
+}
+
+
+
 #endif
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -729,5 +942,5 @@ void test_sort()
 
 	_test_radix_sort(radixSort, temp++);
 
-	printf("Done\n");
+	printf("Sort Done\n");
 }

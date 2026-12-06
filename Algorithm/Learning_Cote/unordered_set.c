@@ -9,7 +9,7 @@ typedef int T;
 typedef struct Node
 {
     int index;
-    struct Node* next;
+    struct Node* root;
     T type;
 } Node;
 
@@ -24,7 +24,7 @@ void set_init(Set* set, int cap)
 {
     set->n = cap;
     set->buckets = (Node**)calloc(cap, sizeof(Node*));
-    set->dummy.next = NULL;
+    set->dummy.root = NULL;
 }
 
 int set_hash(Set* set, T type)
@@ -40,7 +40,7 @@ void set_insert(Set* set, T type)
 
     if (set->buckets[index] != NULL)
     {
-        Node* curr = set->buckets[index]->next;
+        Node* curr = set->buckets[index]->root;
 
         while (curr != NULL && curr->index == index)
         {
@@ -49,7 +49,7 @@ void set_insert(Set* set, T type)
                 return;
             }
 
-            curr = curr->next;
+            curr = curr->root;
         }
     }
 
@@ -58,26 +58,26 @@ void set_insert(Set* set, T type)
     // 없다면, 새로 생성하여 삽입
     Node* created = (Node*)malloc(sizeof(Node));
     created->index = index;
-    created->next = NULL;
+    created->root = NULL;
     created->type = type;
 
     // 인덱스의 머리가 없다면, dummy를 머리로, created 는 목이자 꼬리로
     if (set->buckets[index] == NULL)
     {
-        created->next = set->dummy.next;
-        set->dummy.next = created;
+        created->root = set->dummy.root;
+        set->dummy.root = created;
         set->buckets[index] = &set->dummy;
 
-        if (created->next != NULL)
+        if (created->root != NULL)
         {
-            set->buckets[created->next->index] = created;
+            set->buckets[created->root->index] = created;
         }
     }
     // 인덱스의 머리가 이미 있다면, created를 목으로
     else
     {
-        created->next = set->buckets[index]->next;
-        set->buckets[index]->next = created;
+        created->root = set->buckets[index]->root;
+        set->buckets[index]->root = created;
     }
 }
 
@@ -89,7 +89,7 @@ bool set_find(Set* set, T type)
 
     if (set->buckets[index] != NULL)
     {
-        Node* curr = set->buckets[index]->next;
+        Node* curr = set->buckets[index]->root;
 
         while (curr != NULL && curr->index == index)
         {
@@ -98,7 +98,7 @@ bool set_find(Set* set, T type)
                 return true;
             }
 
-            curr = curr->next;
+            curr = curr->root;
         }
     }
 
@@ -112,11 +112,11 @@ void set_getAll(Set* set, T* offset, int* n)
 {
     int i = 0;
 
-    Node* curr = set->dummy.next;
+    Node* curr = set->dummy.root;
     while (curr != NULL)
     {
         offset[i++] = curr->type;   
-        curr = curr->next;
+        curr = curr->root;
     }
 
     *n = i;
@@ -128,18 +128,18 @@ void set_erase(Set* set, T type)
     if (set->buckets[index] == NULL) return;
 
     Node* prev = set->buckets[index];
-    Node* curr = prev->next;
+    Node* curr = prev->root;
 
     while (curr != NULL && curr->index == index)
     {
         if (curr->type == type)
         {
-            prev->next = curr->next;
+            prev->root = curr->root;
 
             
-            if (curr->next != NULL)
+            if (curr->root != NULL)
             {
-                int nextIndex = curr->next->index;
+                int nextIndex = curr->root->index;
 
                 // 현 노드가 다른 인덱스의 머리였다면, 
                 // prev를 다른 인덱스의 머리로
@@ -151,7 +151,7 @@ void set_erase(Set* set, T type)
 
             // 현 index가 텅 비게 됐다면, 인덱스의 머리를 제거
             if (prev == set->buckets[index] &&
-                (curr->next == NULL || curr->next->index != index))
+                (curr->root == NULL || curr->root->index != index))
             {
                 set->buckets[index] = NULL;
             }
@@ -162,7 +162,7 @@ void set_erase(Set* set, T type)
         }
 
         prev = curr;
-        curr = curr->next;
+        curr = curr->root;
     }
 }
 
@@ -190,7 +190,7 @@ void set_erase(Set* set, T type)
 
 
 
-void test_set()
+void test_unordered_set()
 {
     Set* set = (Set*)malloc(sizeof(Set));
     set_init(set, 7);

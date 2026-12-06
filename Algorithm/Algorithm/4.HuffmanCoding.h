@@ -17,7 +17,7 @@ typedef struct Node
 	struct Node* right;
 } Node;
 
-typedef struct 
+typedef struct
 {
 	Node* data[MAX_CHARS];
 	int size;
@@ -80,7 +80,7 @@ Node* heap_pop(Heap* heap)
 		if (child + 1 < heap->size
 			&& heap->data[child]->freq > heap->data[child + 1]->freq)
 		{
-			child++; 
+			child++;
 			// 오른쪽 자식이 존재하며, 왼쪽보다 작다(위에 있어야 한다)
 		}
 
@@ -214,9 +214,9 @@ static void writeCode(Encoded* enc, word code, int len)
 		word c = code >> secondBits;
 
 		enc->buffer[enc->blocks++] |= c;
-		
+
 		c = code - (c << secondBits);
-		enc->buffer[enc->blocks] |= 
+		enc->buffer[enc->blocks] |=
 			c << (WORD_BIT_COUNT - secondBits);
 		enc->bits = secondBits;
 	}
@@ -257,8 +257,8 @@ void decode(Node* root, Encoded* enc, char* out)
 	for (size_t i = 0; i < totalBits; ++i)
 	{
 		word block = enc->buffer[i / WORD_BIT_COUNT];
-		int bit = (block >> 
-			(WORD_BIT_COUNT - 1 - i % WORD_BIT_COUNT)) 
+		int bit = (block >>
+			(WORD_BIT_COUNT - 1 - i % WORD_BIT_COUNT))
 			& 1;
 
 		curr = bit ? curr->right : curr->left;
@@ -321,7 +321,7 @@ void test_huffmanCoding()
 	Encoded enc;
 	enc.buffer = (word*)calloc(textLen / 8 + 1, sizeof(word));
 	encode(text, &enc, codes);
-	
+
 	char* out = (char*)malloc(sizeof(char) * textLen + 1);
 	decode(root, &enc, out);
 

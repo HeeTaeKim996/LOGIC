@@ -1,51 +1,115 @@
-#include <stdlib.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include <stdbool.h>
-#include <string.h>
 
 
 
-#include <string>
+typedef struct Node
+{
+    int rank;
+    struct Node* root;
+} Node;
+
+void node_init(Node* a)
+{
+    a->rank = 0;
+    a->root = NULL;
+}
+
+
+Node* getRoot(Node* node)
+{
+    if (node->root == NULL) return node;
+
+    node->root = getRoot(node->root);
+
+    return node->root;
+}
+
+void unionNodes(Node* a, Node* b)
+{
+    Node* rootA = getRoot(a);
+    Node* rootB = getRoot(b);
+
+    if (rootA == rootB) return;
+
+    if (rootA->rank > rootB->rank)
+    {
+        rootB->root = rootA;
+        rootA->rank++;
+    }
+    else if (rootA->rank < rootB->rank)
+    {
+        rootA->root = rootB;
+        rootB->rank++;
+    }
+    else
+    {
+        rootB->root = rootA;
+        rootA->rank++;
+    }
+}
+
+
+typedef int Cost[3];
+
+
+int cmp(const void* va, const void* vb)
+{
+    Cost* a = (Cost*)va;
+    Cost* b = (Cost*)vb;
+
+    int ca = (*a)[2];
+    int cb = (*b)[2];
+
+    if (ca == cb) return 0;
+    if (ca > cb) return 1;
+    return -1;
+}
+
+
+
 #include <vector>
 using namespace std;
 
-typedef long long int64;
-
-
-
-long long solution(int n, vector<int> times_cpp) 
+int solution(int n, vector<vector<int>> costs_cpp) 
 {
+    int costsCount = costs_cpp.size();
+
     // to C
-    int64 size = times_cpp.size();
-    int* times = (int*)malloc(sizeof(int) * size);
-    memcpy(times, &times_cpp[0], sizeof(int) * size);
-
-
-    int64 left = times[0];
-    int64 right = (int64)times[size - 1] * n;
-
-
-    while (left <= right)
+    Cost* costs = (Cost*)malloc(sizeof(Cost) * costsCount);
+    for (int i = 0; i < costsCount; ++i)
     {
-        int64 mid = (left + right) / 2;
-
-        int64 sum = 0;
-        for (int i = 0; i < size; ++i)
+        for (int j = 0; j < 3; ++j)
         {
-            sum += mid / times[i];
-        }
-
-
-        if(sum >= n)
-        {
-            right = mid - 1;
-        }
-        else
-        {
-            left = mid + 1;
+            costs[i][j] = costs_cpp[i][j];
         }
     }
 
-    long long answer = 0;
-    return left;
+    qsort(costs, costsCount, sizeof(Cost), cmp);
+
+
+    Node* nodes = (Node*)malloc(sizeof(Node) * n);
+    for (int i = 0; i < n; ++i)
+    {
+        node_init(&nodes[i]);
+    }
+
+
+    int answer = 0;
+    for (int i = 0; i < costsCount; ++i)
+    {
+        Node* rootA = getRoot(&nodes[costs[i][0]]);
+        Node* rootB = getRoot(&nodes[costs[i][1]]);
+
+        if (rootA != rootB)
+        {
+            unionNodes(rootA, rootB);
+            answer += costs[i][2];
+        }
+    }
+
+
+
+    return answer;
 }

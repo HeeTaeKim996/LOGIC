@@ -1,6 +1,2 @@
-﻿  Sort.c
-C:\Users\ttiig\source\repos\LOGIC\Algorithm\Algorithm\Sort.c(20,12): warning C4028: formal parameter 1 different from declaration
-C:\Users\ttiig\source\repos\LOGIC\Algorithm\Algorithm\Sort.c(20,18): warning C4028: formal parameter 2 different from declaration
-  main.c
-  Generating Code...
+﻿  3.DeadLockProfiler.cpp
   Algorithm.vcxproj -> C:\Users\ttiig\source\repos\LOGIC\Algorithm\Algorithm\out\x64\Debug\Algorithm.exe

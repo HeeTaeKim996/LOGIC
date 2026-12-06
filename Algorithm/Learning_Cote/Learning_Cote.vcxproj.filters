@@ -107,6 +107,9 @@
     <Filter Include="Source Files\C\2.includes">
       <UniqueIdentifier>{139ef370-7a29-4f72-b9bb-8cea34de2a0c}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\C\3.set">
+      <UniqueIdentifier>{a847da61-0ba8-40c7-ae43-e3435a369aee}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="04.필수문법_1_문자열_기본문법.cpp">
@@ -229,7 +232,7 @@
     <ClCompile Include="queue.c">
       <Filter>Source Files\C\1.DataStructure\2.queue</Filter>
     </ClCompile>
-    <ClCompile Include="set.c">
+    <ClCompile Include="unordered_set.c">
       <Filter>Source Files\C\1.DataStructure\4.set</Filter>
     </ClCompile>
   </ItemGroup>
@@ -267,14 +270,17 @@
     <Text Include="14_16정리.txt">
       <Filter>Source Files\C++\14_16%28백트래킹_DP_Greedy%29</Filter>
     </Text>
-    <Text Include="summary.txt">
-      <Filter>Source Files</Filter>
-    </Text>
     <Text Include="set정리.txt">
       <Filter>Source Files\C\1.DataStructure\4.set</Filter>
     </Text>
     <Text Include="map정리.txt">
       <Filter>Source Files\C\1.DataStructure\5.map</Filter>
+    </Text>
+    <Text Include="summary.txt">
+      <Filter>Source Files\C</Filter>
+    </Text>
+    <Text Include="2.Kruskal.txt">
+      <Filter>Source Files\C\3.set</Filter>
     </Text>
   </ItemGroup>
   <ItemGroup>
@@ -286,7 +292,7 @@
     <ClInclude Include="vec.c">
       <Filter>Source Files\C\1.DataStructure\3.vector</Filter>
     </ClInclude>
-    <ClInclude Include="map.c">
+    <ClInclude Include="unordered_map.c">
       <Filter>Source Files\C\1.DataStructure\5.map</Filter>
     </ClInclude>
     <ClInclude Include="priority_queue.c">
@@ -301,8 +307,8 @@
     <ClInclude Include="3.gcd_lcm.h">
       <Filter>Source Files\C\2.includes</Filter>
     </ClInclude>
-    <ClInclude Include="HuffmanCoding.h">
-      <Filter>Source Files\C</Filter>
+    <ClInclude Include="1.set.h">
+      <Filter>Source Files\C\3.set</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

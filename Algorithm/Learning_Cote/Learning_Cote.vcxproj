@@ -169,7 +169,7 @@
     <ClCompile Include="PracticeSheet.cpp" />
     <ClCompile Include="PracticeSheet.h" />
     <ClCompile Include="queue.c" />
-    <ClCompile Include="set.c" />
+    <ClCompile Include="unordered_set.c" />
     <ClCompile Include="stack.c" />
   </ItemGroup>
   <ItemGroup>
@@ -179,6 +179,7 @@
     <Text Include="14_16정리.txt" />
     <Text Include="15.DP_정리.txt" />
     <Text Include="16.Greedy정리.txt" />
+    <Text Include="2.Kruskal.txt" />
     <Text Include="map정리.txt" />
     <Text Include="set정리.txt" />
     <Text Include="sto 시리즈 정리.txt" />
@@ -194,8 +195,8 @@
   <ItemGroup>
     <ClInclude Include="2.bsearch.h" />
     <ClInclude Include="3.gcd_lcm.h" />
-    <ClInclude Include="HuffmanCoding.h" />
-    <ClInclude Include="map.c" />
+    <ClInclude Include="1.set.h" />
+    <ClInclude Include="unordered_map.c" />
     <ClInclude Include="priority_queue.c" />
     <ClInclude Include="1.sort.h" />
     <ClInclude Include="vec.c" />

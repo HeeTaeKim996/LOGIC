@@ -25,7 +25,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="main.c">
+    <ClCompile Include="main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="FixedArray.cpp">
@@ -42,6 +42,9 @@
     </ClCompile>
     <ClCompile Include="Sort.c">
       <Filter>Source Files\002.Sort</Filter>
+    </ClCompile>
+    <ClCompile Include="3.DeadLockProfiler.cpp">
+      <Filter>Source Files\999.ETC</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -80,6 +83,12 @@
     </ClInclude>
     <ClInclude Include="Sort.h">
       <Filter>Source Files\002.Sort</Filter>
+    </ClInclude>
+    <ClInclude Include="4.HuffmanCoding.h">
+      <Filter>Source Files\999.ETC</Filter>
+    </ClInclude>
+    <ClInclude Include="3.DeadLockProfiler.h">
+      <Filter>Source Files\999.ETC</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

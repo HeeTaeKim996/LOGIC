@@ -2,19 +2,50 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="94105101-64de-408e-aad7-cc54485f6c9c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/FileContentIndex/44647dcd-f32e-444e-9320-e8a9b8fe9957.vsidx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/FileContentIndex/6941c019-9923-44ec-aaa3-4afe061f56d8.vsidx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/FileContentIndex/8674127d-8b11-4939-943e-cbc328cb1f5c.vsidx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/FileContentIndex/ae0f1ca8-e3b7-4767-8efd-d4d4020092c8.vsidx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/.suo" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/.suo" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/Browse.VC.db" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/Browse.VC.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/DocumentLayout.backup.json" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/DocumentLayout.backup.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/DocumentLayout.json" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/DocumentLayout.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/Solution.VC.db" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/Solution.VC.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/ipch/AutoPCH/40ea7a90b3ca02d9/PRACTICESHEET.ipch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/ipch/AutoPCH/40ea7f90b3ca0b58/PRACTICESHEET.ipch" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/ipch/AutoPCH/40ea7f90b3ca0b58/PRACTICESHEET.ipch" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/ipch/AutoPCH/c0e5293f58ba03b8/SORT.ipch" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/ipch/AutoPCH/c0e5293f58ba03b8/SORT.ipch" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/ipch/AutoPCH/ceeaba639b3fba00/SET.ipch" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/.vs/Algorithm/v17/ipch/AutoPCH/ceeaba639b3fba00/SET.ipch" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Algorithm/Algorithm.vcxproj" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Algorithm/Algorithm.vcxproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Algorithm/Algorithm.vcxproj.filters" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Algorithm/Algorithm.vcxproj.filters" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Algorithm/Sort.c" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Algorithm/Sort.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.Build.CppClean.log" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.Build.CppClean.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.log" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.pch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.tlog/CL.command.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.tlog/CL.command.1.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.tlog/CL.read.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.tlog/CL.read.1.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.tlog/CL.write.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.tlog/CL.write.1.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.tlog/link.read.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/Algorithm.tlog/link.read.1.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/vc143.idb" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Algorithm/x64/Debug/vc143.idb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/1.sort.h" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/1.sort.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/12.정렬 정리.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/12.정렬 정리.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/HuffmanCoding.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/Learning_Cote.vcxproj" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/Learning_Cote.vcxproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/Learning_Cote.vcxproj.filters" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/Learning_Cote.vcxproj.filters" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/PracticeSheet.h" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/PracticeSheet.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/main.c" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/main.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/map.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/set.c" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/CL.command.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/CL.command.1.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/CL.read.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/CL.read.1.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/CL.write.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/CL.write.1.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/Cl.items.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/Cl.items.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/link.command.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/link.command.1.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/link.read.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/link.read.1.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/link.secondary.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/link.secondary.1.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/link.write.1.tlog" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Cote.tlog/link.write.1.tlog" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Learning_Cote.log" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/Learning_Cote.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/vc143.idb" beforeDir="false" afterPath="$PROJECT_DIR$/../Algorithm/Learning_Cote/x64/Debug/vc143.idb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Behaviour/Command.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Behaviour/Command.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Behaviour/Memento.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Behaviour/Memento.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Behaviour/Publish_Subscriber.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Behaviour/Publish_Subscriber.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Behaviour/Specification.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Behaviour/Specification.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Behaviour/Visitor.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Behaviour/Visitor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Structual/Decorator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Structual/Decorator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Structual/Facade.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Structual/Facade.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../Libraries/000.MemoryAddresser/.vs/MemoryAddresser/FileContentIndex/32ca985d-f08f-40ce-9f4d-ae295c812bd3.vsidx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../Libraries/000.MemoryAddresser/.vs/MemoryAddresser/v17/.suo" beforeDir="false" afterPath="$PROJECT_DIR$/../Libraries/000.MemoryAddresser/.vs/MemoryAddresser/v17/.suo" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../Libraries/000.MemoryAddresser/.vs/MemoryAddresser/v17/Browse.VC.db" beforeDir="false" afterPath="$PROJECT_DIR$/../Libraries/000.MemoryAddresser/.vs/MemoryAddresser/v17/Browse.VC.db" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../Libraries/000.MemoryAddresser/.vs/MemoryAddresser/v17/DocumentLayout.backup.json" beforeDir="false" afterPath="$PROJECT_DIR$/../Libraries/000.MemoryAddresser/.vs/MemoryAddresser/v17/DocumentLayout.backup.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../Libraries/000.MemoryAddresser/.vs/MemoryAddresser/v17/DocumentLayout.json" beforeDir="false" afterPath="$PROJECT_DIR$/../Libraries/000.MemoryAddresser/.vs/MemoryAddresser/v17/DocumentLayout.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

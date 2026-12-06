@@ -10,9 +10,9 @@ typedef int Val;
 typedef struct Node
 {
 	int index;
-	struct Node* next;
+	struct Node* root;
 	Key key;
-	Val val;
+	Val id;
 } Node;
 
 typedef struct Map
@@ -26,7 +26,7 @@ void map_init(Map* map, int cap)
 {
 	map->n = cap;
 	map->buckets = (Node**)calloc(cap, sizeof(Node*));
-	map->dummy.next = NULL;
+	map->dummy.root = NULL;
 }
 
 int map_hash(Map* map, Key key)
@@ -41,44 +41,44 @@ void map_insert(Map* map, Key key, Val val)
 
 	if (map->buckets[index] != NULL)
 	{
-		Node* curr = map->buckets[index]->next;
+		Node* curr = map->buckets[index]->root;
 
 		while (curr != NULL && curr->index == index)
 		{
 			if (curr->key == key)
 			{
-				curr->val = val;
+				curr->id = val;
 				return;
 			}
 
-			curr = curr->next;
+			curr = curr->root;
 		}
 	}
 
 	// 없다면, 새로 생성하여 삽입
 	Node* created = (Node*)malloc(sizeof(Node));
 	created->index = index;
-	created->next = NULL;
+	created->root = NULL;
 	created->key = key;
-	created->val = val;
+	created->id = val;
 
 	// 인덱스의 머리가 없다면, dummy를 머리로, created 는 목이자 꼬리로
 	if (map->buckets[index] == NULL)
 	{
-		created->next = map->dummy.next;
-		map->dummy.next = created;
+		created->root = map->dummy.root;
+		map->dummy.root = created;
 		map->buckets[index] = &map->dummy;
 
-		if (created->next != NULL)
+		if (created->root != NULL)
 		{
-			map->buckets[created->next->index] = created;
+			map->buckets[created->root->index] = created;
 		}
 	}
 	// 인덱스의 머리가 이미 있다면, created를 목으로
 	else
 	{
-		created->next = map->buckets[index]->next;
-		map->buckets[index]->next = created;
+		created->root = map->buckets[index]->root;
+		map->buckets[index]->root = created;
 	}
 }
 
@@ -88,16 +88,16 @@ Val* map_at(Map* map, Key key)
 
 	if (map->buckets[index] != NULL)
 	{
-		Node* curr = map->buckets[index]->next;
+		Node* curr = map->buckets[index]->root;
 
 		while (curr != NULL && curr->index == index)
 		{
 			if (curr->key == key)
 			{
-				return &curr->val;
+				return &curr->id;
 			}
 
-			curr = curr->next;
+			curr = curr->root;
 		}
 	}
 
@@ -111,18 +111,18 @@ void map_erase(Map* map, Key key)
 	if (map->buckets[index] == NULL) return;
 
 	Node* prev = map->buckets[index];
-	Node* curr = prev->next;
+	Node* curr = prev->root;
 
 	while (curr != NULL && curr->index == index)
 	{
 		if (curr->key == key)
 		{
-			prev->next = curr->next;
+			prev->root = curr->root;
 
 			
-			if (curr->next != NULL)
+			if (curr->root != NULL)
 			{
-				int nextIndex = curr->next->index;
+				int nextIndex = curr->root->index;
 
 				// 현 노드가 다른 인덱스의 머리였다면, 
 				// prev를 다른 인덱스의 머리로
@@ -134,7 +134,7 @@ void map_erase(Map* map, Key key)
 
 			// 현 index 가 텅 비게 됐다면, 인덱스의 머리를 제거
 			if (prev == map->buckets[index]
-				&& (curr->next == NULL || curr->next->index != index))
+				&& (curr->root == NULL || curr->root->index != index))
 			{
 				map->buckets[index] = NULL;
 			}
@@ -144,7 +144,7 @@ void map_erase(Map* map, Key key)
 		}
 
 		prev = curr;
-		curr = curr->next;
+		curr = curr->root;
 	}
 }
 
@@ -180,7 +180,7 @@ void map_erase(Map* map, Key key)
 
 
 
-void test_map()
+void test_unordered_map()
 {
 	Map* map = (Map*)malloc(sizeof(Map));
 	map_init(map, 5);
