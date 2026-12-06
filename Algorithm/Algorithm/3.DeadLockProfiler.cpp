@@ -58,16 +58,15 @@ void DeadLockProfiler::checkCycle()
 	const size_t lockCount = _nameToId.size();
 
 	CheckInfos infos;
-	infos.started = vector<bool>(lockCount, false);
-	infos.finished = vector<bool>(lockCount, false);
+	infos.states = vector<State>(lockCount);
 	infos.parent = vector<size_t>(lockCount, -1);
 
 
 	for (int i = 0; i < lockCount; ++i)
 	{
-		if (infos.started[i] == false)
+		if (infos.states[i] == State::ready)
 		{
-			infos.started[i] = true;
+			infos.states[i] = State::running;
 			dfs(i, infos);
 		}
 	}
@@ -80,7 +79,7 @@ void DeadLockProfiler::dfs(size_t here, CheckInfos& inf)
 	if (findIt == _edgesHistory.end())
 	{
 		// 종점 노드라면, 순환이 없다 판단하고 즉시 종료
-		inf.finished[here] = true;
+		inf.states[here] = State::finished;
 		return;
 	}
 
@@ -88,10 +87,10 @@ void DeadLockProfiler::dfs(size_t here, CheckInfos& inf)
 	set<size_t>& edges = findIt->second;
 	for (size_t there : edges)
 	{
-		if (inf.started[there] == false)
+		if (inf.states[there] == State::ready)
 		{
 			// 검사가 시작되지 않은 노드라면, 검사 (dfs) 
-			inf.started[there] = true;
+			inf.states[there] = State::running;
 			inf.parent[there] = here;
 			dfs(there, inf);
 			continue;
@@ -99,14 +98,16 @@ void DeadLockProfiler::dfs(size_t here, CheckInfos& inf)
 
 
 		// 이미 순환이 없다고 검사된 노드.
-		// 위 종단노드 처리 또는 아래 inf.finished[here] = true 가 처리된 노드로,
+		// 위 종단노드 처리 또는 
+		// 아래 inf.states[here] = State::finished 가 처리된 노드로,
 		// 이미 순환이 없다고 판단된 노드이기에, 검사 생략 가능
-		if (inf.finished[there]) continue;
+		if (inf.states[there] == State::finished) continue;
 
 		
 
 
-		// 여기까지 왔다면, 확정적으로 순환 발생
+		// 여기까지 왔다면, inf.states[there] == State::running 이므로, 
+		// 확정적으로 순환 발생
 		printf("데드락 확인 : \n");
 		printf("%s -> %s\n", _idToName[here], _idToName[there]);
 		size_t now = here;
@@ -120,7 +121,8 @@ void DeadLockProfiler::dfs(size_t here, CheckInfos& inf)
 		assert(0);
 	}
 
-	inf.finished[here] = true;
+	inf.states[here] = State::finished; 
+	// 자손 노드들이 종료됨. 자신도 종료 (순환 없음 확인)
 }
 
 

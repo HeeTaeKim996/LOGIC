@@ -27,17 +27,24 @@ using namespace std;
 
 
 
-struct CheckInfos
-{
-	vector<bool> started;
-	vector<bool> finished;
-	vector<size_t> parent;
-};
+
 
 
 class DeadLockProfiler
 {
-	
+	enum class State : unsigned char
+	{
+		ready = 0,
+		running,
+		finished
+	};
+
+
+	struct CheckInfos
+	{
+		vector<State> states;
+		vector<size_t> parent;
+	};
 
 public:
 	void pushLock(const char* name);
