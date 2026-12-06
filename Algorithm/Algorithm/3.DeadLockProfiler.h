@@ -29,7 +29,7 @@ using namespace std;
 
 struct CheckInfos
 {
-	vector<bool> checked;
+	vector<bool> started;
 	vector<bool> finished;
 	vector<size_t> parent;
 };

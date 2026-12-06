@@ -58,16 +58,16 @@ void DeadLockProfiler::checkCycle()
 	const size_t lockCount = _nameToId.size();
 
 	CheckInfos infos;
-	infos.checked = vector<bool>(lockCount, false);
+	infos.started = vector<bool>(lockCount, false);
 	infos.finished = vector<bool>(lockCount, false);
 	infos.parent = vector<size_t>(lockCount, -1);
 
 
 	for (int i = 0; i < lockCount; ++i)
 	{
-		if (infos.checked[i] == false)
+		if (infos.started[i] == false)
 		{
-			infos.checked[i] = true;
+			infos.started[i] = true;
 			dfs(i, infos);
 		}
 	}
@@ -88,10 +88,10 @@ void DeadLockProfiler::dfs(size_t here, CheckInfos& inf)
 	set<size_t>& edges = findIt->second;
 	for (size_t there : edges)
 	{
-		if (inf.checked[there] == false)
+		if (inf.started[there] == false)
 		{
-			// 검사되지 않은 노드라면, 검사 (dfs) 
-			inf.checked[there] = true;
+			// 검사가 시작되지 않은 노드라면, 검사 (dfs) 
+			inf.started[there] = true;
 			inf.parent[there] = here;
 			dfs(there, inf);
 			continue;
