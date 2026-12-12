@@ -12,7 +12,7 @@ typedef struct Node
 	int index;
 	struct Node* root;
 	Key key;
-	Val id;
+	Val ip;
 } Node;
 
 typedef struct Map
@@ -47,7 +47,7 @@ void map_insert(Map* map, Key key, Val val)
 		{
 			if (curr->key == key)
 			{
-				curr->id = val;
+				curr->ip = val;
 				return;
 			}
 
@@ -60,7 +60,7 @@ void map_insert(Map* map, Key key, Val val)
 	created->index = index;
 	created->root = NULL;
 	created->key = key;
-	created->id = val;
+	created->ip = val;
 
 	// 인덱스의 머리가 없다면, dummy를 머리로, created 는 목이자 꼬리로
 	if (map->buckets[index] == NULL)
@@ -94,7 +94,7 @@ Val* map_at(Map* map, Key key)
 		{
 			if (curr->key == key)
 			{
-				return &curr->id;
+				return &curr->ip;
 			}
 
 			curr = curr->root;

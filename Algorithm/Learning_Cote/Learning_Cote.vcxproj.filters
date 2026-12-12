@@ -110,6 +110,9 @@
     <Filter Include="Source Files\C\3.set">
       <UniqueIdentifier>{a847da61-0ba8-40c7-ae43-e3435a369aee}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\C\4.Graph">
+      <UniqueIdentifier>{2cbb775a-c27c-4931-9ba4-6da6c70a99a9}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="04.필수문법_1_문자열_기본문법.cpp">
@@ -309,6 +312,12 @@
     </ClInclude>
     <ClInclude Include="1.set.h">
       <Filter>Source Files\C\3.set</Filter>
+    </ClInclude>
+    <ClInclude Include="1.Dijkstra.h">
+      <Filter>Source Files\C\4.Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="2.BellmanFord.h">
+      <Filter>Source Files\C\4.Graph</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

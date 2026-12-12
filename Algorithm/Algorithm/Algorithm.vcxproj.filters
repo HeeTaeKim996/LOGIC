@@ -23,6 +23,12 @@
     <Filter Include="Source Files\Deprecated">
       <UniqueIdentifier>{8c69986c-eb85-43f9-b797-53d84d13f1d0}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\004.CycleChecker">
+      <UniqueIdentifier>{535e65d9-3426-4a5c-8f68-59b576c16add}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\005.Graph">
+      <UniqueIdentifier>{563fe66a-04be-4b58-b87b-774c45ba4cc3}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -43,8 +49,14 @@
     <ClCompile Include="Sort.c">
       <Filter>Source Files\002.Sort</Filter>
     </ClCompile>
-    <ClCompile Include="3.DeadLockProfiler.cpp">
-      <Filter>Source Files\999.ETC</Filter>
+    <ClCompile Include="2.BinaryCycleChecker.cpp">
+      <Filter>Source Files\004.CycleChecker</Filter>
+    </ClCompile>
+    <ClCompile Include="3.SECyclerChecker.cpp">
+      <Filter>Source Files\004.CycleChecker</Filter>
+    </ClCompile>
+    <ClCompile Include="1.CycleChecker.cpp">
+      <Filter>Source Files\004.CycleChecker</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -87,8 +99,26 @@
     <ClInclude Include="4.HuffmanCoding.h">
       <Filter>Source Files\999.ETC</Filter>
     </ClInclude>
-    <ClInclude Include="3.DeadLockProfiler.h">
-      <Filter>Source Files\999.ETC</Filter>
+    <ClInclude Include="2.BinaryCycleChecker.h">
+      <Filter>Source Files\004.CycleChecker</Filter>
+    </ClInclude>
+    <ClInclude Include="3.SECyclerChecker.h">
+      <Filter>Source Files\004.CycleChecker</Filter>
+    </ClInclude>
+    <ClInclude Include="1.CycleChecker.h">
+      <Filter>Source Files\004.CycleChecker</Filter>
+    </ClInclude>
+    <ClInclude Include="RIP.h">
+      <Filter>Source Files\005.Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="2.BellmanFord.h">
+      <Filter>Source Files\005.Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="1.Dijkstra.h">
+      <Filter>Source Files\005.Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="1_2.Dijkstra.h">
+      <Filter>Source Files\005.Graph</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

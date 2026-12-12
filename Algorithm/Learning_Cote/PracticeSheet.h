@@ -1,115 +1,386 @@
-#include <stdio.h>
 #include <stdlib.h>
+#include <stdio.h>
 #include <stdbool.h>
+#include <climits>
+#include <string.h>
+
 
 
 
 typedef struct Node
 {
-    int rank;
-    struct Node* root;
+    int cost;
+
+    int ip;
+    
+    struct Node* prevForDebug;
+    struct Node* nextHop;
+
+    int index;
+
+    struct Node** nextNodes;
+    int* nextCosts;
+    int n;
+    int cap;
 } Node;
 
-void node_init(Node* a)
+
+void node_init(Node* node, int ip)
 {
-    a->rank = 0;
-    a->root = NULL;
+    node->cost = 0;
+    node->prevForDebug = NULL;
+    node->nextHop = NULL;
+    node->index = -1;
+    node->ip = ip;
+
+    node->cap = 1;
+    node->n = 0;
+
+    node->nextNodes = (Node**)malloc(node->cap * sizeof(Node*));
+    node->nextCosts = (int*)malloc(node->cap * sizeof(int));
+}
+
+void node_resize(Node* node, int cap)
+{
+    Node** nextNodes = (Node**)malloc(cap * sizeof(Node*));
+    memcpy(nextNodes, node->nextNodes, node->cap * sizeof(Node*));
+
+    free(node->nextNodes);
+    node->nextNodes = nextNodes;
+
+
+    int* nextCosts = (int*)malloc(cap * sizeof(int));
+    memcpy(nextCosts, node->nextCosts, node->cap * sizeof(int));
+
+    free(node->nextCosts);
+    node->nextCosts = nextCosts;
+
+
+    node->cap = cap;
 }
 
 
-Node* getRoot(Node* node)
+void node_connect(Node* a, Node* b, int cost)
 {
-    if (node->root == NULL) return node;
+    if (a->n == a->cap) node_resize(a, a->cap * 2);
+    if (b->n == b->cap) node_resize(b, b->cap * 2);
 
-    node->root = getRoot(node->root);
+    a->nextNodes[a->n] = b;
+    a->nextCosts[a->n++] = cost;
 
-    return node->root;
+    b->nextNodes[b->n] = a;
+    b->nextCosts[b->n++] = cost;
 }
 
-void unionNodes(Node* a, Node* b)
+void node_free(Node* node)
 {
-    Node* rootA = getRoot(a);
-    Node* rootB = getRoot(b);
-
-    if (rootA == rootB) return;
-
-    if (rootA->rank > rootB->rank)
-    {
-        rootB->root = rootA;
-        rootA->rank++;
-    }
-    else if (rootA->rank < rootB->rank)
-    {
-        rootA->root = rootB;
-        rootB->rank++;
-    }
-    else
-    {
-        rootB->root = rootA;
-        rootA->rank++;
-    }
+    free(node->nextNodes);
+    free(node->nextCosts);
 }
 
 
-typedef int Cost[3];
+int N;
+typedef int road[3];
+Node* nodes;
+
+
+void initialize(int n, road* roads, int roadCount)
+{
+    N = n;
+    nodes = (Node*)malloc(n * sizeof(Node));
+
+    for (int i = 0; i < n; ++i)
+    {
+        node_init(&nodes[i], i + 1);
+    }
+
+    int from = -1;
+    int to = -1;
+
+    for (int i = 0; i < roadCount; ++i)
+    {
+        road* road = &roads[i];
+        if (from == roads[i][0] && to == roads[i][1]) continue;
+
+        from = roads[i][0];
+        to = roads[i][1];
+
+        node_connect(&nodes[from], &nodes[to], roads[i][2]);
+    }
+
+
+
+    //for (int i = 0; i < n; ++i)
+    //{
+    //    Node* node = &nodes[i];
+
+    //    printf("%d : \n", node->ip);
+    //    for (int i = 0; i < node->n; ++i)
+    //    {
+    //        printf("%d : %d\n", node->nextNodes[i]->ip, node->nextCosts[i]);
+    //    }
+    //    printf("\n");
+    //}
+}
+
+
+void heap_up(Node** offset, Node* mover)
+{
+    int child = mover->index;
+    int parent;
+
+    for (; child > 0; child = parent)
+    {
+        parent = (child - 1) / 2;
+
+        Node* parentNode = offset[parent];
+        if (parentNode->cost <= mover->cost) break;
+
+        offset[child] = offset[parent];
+        parentNode->index = child;
+    }
+    
+    offset[child] = mover;
+    mover->index = child;
+
+    //printf("Child : %d\n", offset[child]->ip);
+}
+
+void heap_push(Node** offset, Node* node, int insertIndex)
+{
+    offset[insertIndex] = node;
+    node->index = insertIndex;
+
+    heap_up(offset, node);
+}
+
+void heap_pop(Node** offset, int lastChild)
+{
+    if (lastChild <= 0) return;
+    
+    Node* mover = offset[lastChild--];
+
+    int child;
+    int parent = 0;
+    for (; parent * 2 + 1 <= lastChild; parent = child)
+    {
+        child = parent * 2 + 1;
+
+        if (child < lastChild
+            && offset[child + 1]->cost < offset[child]->cost)
+        {
+            ++child;
+        }
+
+        Node* childNode = offset[child];
+        if (mover->cost <= childNode->cost) break;
+
+        offset[parent] = childNode;
+        childNode->index = parent;
+    }
+
+    offset[parent] = mover;
+    mover->index = parent;
+
+}
+
+
+void dijkstra(int start)
+{
+    Node** offset = (Node**)malloc(N * sizeof(Node*));
+
+    
+    Node* startNode = &nodes[start];
+    startNode->cost = 0;
+
+    int heapSize = 0;
+    heap_push(offset, startNode, heapSize++);
+    
+    
+    while (heapSize > 0)
+    {
+        Node* node = offset[0];
+        //printf("POP : %d \n", node->ip);
+
+        heap_pop(offset, --heapSize);
+
+        
+
+        for (int i = 0; i < node->n; ++i)
+        {
+            Node* nextNode = node->nextNodes[i];
+            int nextCost = node->nextCosts[i];
+
+            if (nextNode->index == -1)
+            {
+                nextNode->cost = node->cost + nextCost;
+                nextNode->prevForDebug = node;
+                nextNode->nextHop = node == startNode ? nextNode : node->nextHop;
+
+                heap_push(offset, nextNode, heapSize++);
+            }
+            else
+            {
+                int newCost = node->cost + nextCost;
+                if (newCost < nextNode->cost)
+                {
+                    nextNode->cost = newCost;
+                    nextNode->prevForDebug = node;
+                    nextNode->nextHop = node == startNode ? nextNode : node->nextHop;
+
+                    heap_up(offset, nextNode);
+                }
+            }       
+        }
+
+    }
+
+
+    free(offset);
+}
+
+
+
+
+
 
 
 int cmp(const void* va, const void* vb)
 {
-    Cost* a = (Cost*)va;
-    Cost* b = (Cost*)vb;
+    road* a = (road*)va;
+    road* b = (road*)vb;
 
-    int ca = (*a)[2];
-    int cb = (*b)[2];
+    if ((*a)[0] != (*b)[0])
+    {
+        if ((*a)[0] > (*b)[0]) return 1;
+        return -1;
+    }
 
-    if (ca == cb) return 0;
-    if (ca > cb) return 1;
-    return -1;
+    if ((*a)[1] != (*b)[1])
+    {
+        if ((*a)[1] > (*b)[1]) return 1;
+        return -1;
+    }
+
+    return (*a)[2] > (*b)[2];
 }
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#include <iostream>
 #include <vector>
 using namespace std;
 
-int solution(int n, vector<vector<int>> costs_cpp) 
+
+int solution(int n, vector<vector<int> > road_cpp, int K) 
 {
-    int costsCount = costs_cpp.size();
-
-    // to C
-    Cost* costs = (Cost*)malloc(sizeof(Cost) * costsCount);
-    for (int i = 0; i < costsCount; ++i)
+    // toC
+    int roadCount = road_cpp.size();
+    road* roads = (road*)malloc(roadCount * sizeof(road));
+    
+    for (int i = 0; i < roadCount; ++i)
     {
-        for (int j = 0; j < 3; ++j)
+        for (int j = 0; j < 2; ++j)
         {
-            costs[i][j] = costs_cpp[i][j];
+            roads[i][j] = road_cpp[i][j] - 1;
         }
+        roads[i][2] = road_cpp[i][2];
     }
 
-    qsort(costs, costsCount, sizeof(Cost), cmp);
 
+    // play
+    qsort(roads, roadCount, sizeof(road), cmp);
 
-    Node* nodes = (Node*)malloc(sizeof(Node) * n);
-    for (int i = 0; i < n; ++i)
-    {
-        node_init(&nodes[i]);
-    }
+    initialize(n, roads, roadCount);
+
+    dijkstra(0);
+
+    // 경로 확인
+    //for (int i = 0; i < N; ++i)
+    //{
+    //    Node* node = &nodes[i];
+    //    while (node)
+    //    {
+    //        printf("%d(%d) <- ", node->ip, node->cost);
+    //        node = node->prevForDebug;
+    //    }
+    //    printf("\n");
+    //}
+
+    // startNode 기준 nextNode
+    //for (int i = 1; i < N; ++i)
+    //{
+    //    Node* node = &nodes[i];
+
+    //    printf("%d : %d\n", node->ip, node->nextHop->ip);
+    //}
+
 
 
     int answer = 0;
-    for (int i = 0; i < costsCount; ++i)
+    for (int i = 0; i < N; ++i)
     {
-        Node* rootA = getRoot(&nodes[costs[i][0]]);
-        Node* rootB = getRoot(&nodes[costs[i][1]]);
-
-        if (rootA != rootB)
-        {
-            unionNodes(rootA, rootB);
-            answer += costs[i][2];
-        }
+        if (nodes[i].cost <= K) ++answer;
+        node_free(&nodes[i]);
     }
-
-
+    free(roads);
+    free(nodes); nodes = NULL;
 
     return answer;
 }

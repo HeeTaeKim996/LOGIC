@@ -14,11 +14,15 @@ void main()
 
 #else // cpp
 
-#include "3.DeadLockProfiler.h"
+#include "2.BinaryCycleChecker.h"
+#include "3.SECyclerChecker.h"
+#include "RIP.h"
 
 void main()
 {
-	test_deadkLockProfiler();
+	//test_binaryCyclerChecker();
+	//test_SECyclerChecker();
+	rip::test_RIP();
 }
 
 #endif
