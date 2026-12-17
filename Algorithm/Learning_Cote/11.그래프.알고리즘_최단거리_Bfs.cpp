@@ -9,7 +9,7 @@ using namespace std;
 
 /*
     - 하단은 코테 문제 : https://school.programmers.co.kr/learn/courses/30/lessons/1844  의 내용이다.
-    - Dfs를 활용한 최단거리는, 게임의 네브메시에도 사용되는 개념이라 하여, 따로 정리했다.
+    - bfs를 활용한 최단거리는, 게임의 네브메시에도 사용되는 개념이라 하여, 따로 정리했다.
     - 우선 위 코테문제와도 연관하여, Node 를 포인터로 가지면, 캐시 효율이 떨어져, 성능 100 으로 안나온다. 따라서 아래 코드처럼, Node를 2차원의 배열로 직접 들고 있어야 하고, Pos 로 현재 위치를 갱신하고, Node& 를 가져오는데 사용해야 한다.
     - 기존 그래프 에서는 From 에서 vector 또는 map 으로 to 들을 가지고 있어야 하지만, 최단거리에서는 캐시 성능을 좋게 하기 위해, 가변데이터를 갖고 있지 않고, to 에서 from 의 위치를 저장하여, 최단경로 를 기록해야 한다.
     - 아래에서 IsPossible에 주목해서, 반드시 IsPossible의 체크 대상 항목에, IsPossible 일 때에 Node에 변경하는 요소가 있어야 한다. 아래에서는 dist가 해당된다. 만약 그렇게 하지 않으면, queue 는 너비탐색이기 때문에, queue 에 중복된 Pos가 들어간다 ( 자식이 아닌, 손자 세대부터 )
@@ -62,7 +62,7 @@ struct Graph
         }
     };
 
-    int Dfs(const vector<vector<int>> maps, Pos start, Pos end)
+    int bfs(const vector<vector<int>> maps, Pos start, Pos end)
     {
         int yMax = maps.size() - 1;
         int xMax = maps[0].size() - 1;
@@ -138,7 +138,7 @@ int solution(vector<vector<int> > maps)
 {
     Graph graph;
 
-    int answer = graph.Dfs(maps, Pos(0, 0), Pos(maps.size() - 1, maps[0].size() - 1));
+    int answer = graph.bfs(maps, Pos(0, 0), Pos(maps.size() - 1, maps[0].size() - 1));
     return answer;
 }
 

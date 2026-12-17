@@ -113,6 +113,12 @@
     <Filter Include="Source Files\C\4.Graph">
       <UniqueIdentifier>{2cbb775a-c27c-4931-9ba4-6da6c70a99a9}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\C\5.백트래킹_DP_Greedy">
+      <UniqueIdentifier>{4385dda5-31d8-449e-a5b3-e3225b21975c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\C\5.백트래킹_DP_Greedy\3.Greedy">
+      <UniqueIdentifier>{de3ea1ab-3355-4cdc-92eb-b1fc8bbf47bf}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="04.필수문법_1_문자열_기본문법.cpp">
@@ -211,9 +217,6 @@
     <ClCompile Include="999.기타_6_엑셀컬럼넘버링.cpp">
       <Filter>Source Files\C++\999.기타</Filter>
     </ClCompile>
-    <ClCompile Include="999.기타_7_Calander.cpp">
-      <Filter>Source Files\C++\999.기타</Filter>
-    </ClCompile>
     <ClCompile Include="10.2_Kruskal_Algorithm.cpp">
       <Filter>Source Files\C++\10.집합</Filter>
     </ClCompile>
@@ -285,6 +288,9 @@
     <Text Include="2.Kruskal.txt">
       <Filter>Source Files\C\3.set</Filter>
     </Text>
+    <Text Include="정리.txt">
+      <Filter>Source Files\C\5.백트래킹_DP_Greedy</Filter>
+    </Text>
   </ItemGroup>
   <ItemGroup>
     <None Include="실습_큐.text">
@@ -318,6 +324,12 @@
     </ClInclude>
     <ClInclude Include="2.BellmanFord.h">
       <Filter>Source Files\C\4.Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="3.%28bfs%29ShortestPath.h">
+      <Filter>Source Files\C\4.Graph</Filter>
+    </ClInclude>
+    <ClInclude Include="1.큰수만들기.h">
+      <Filter>Source Files\C\5.백트래킹_DP_Greedy\3.Greedy</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

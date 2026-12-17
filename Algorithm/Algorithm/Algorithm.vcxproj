@@ -160,6 +160,7 @@
     <ClInclude Include="2.BellmanFord.h" />
     <ClInclude Include="1.Dijkstra.h" />
     <ClInclude Include="1_2.Dijkstra.h" />
+    <ClInclude Include="3.Calender.h" />
     <ClInclude Include="FixedArray.h" />
     <ClInclude Include="3.1.StringMatch.h" />
     <ClInclude Include="3.2.Trie.h" />

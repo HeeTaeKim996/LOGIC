@@ -12,7 +12,7 @@ typedef struct
     bool visited;
 } Node;
 
-int N;
+int n;
 Node* nodes;
 
 typedef int road[3];
@@ -20,15 +20,15 @@ typedef int road[3];
 // 문제마다 코드 다름
 void initializeNodes(road* roads, int roadCount)
 {
-    nodes = (Node*)malloc(N * sizeof(Node));
-    for (int i = 0; i < N; ++i)
+    nodes = (Node*)malloc(n * sizeof(Node));
+    for (int i = 0; i < n; ++i)
     {
         Node* node = &nodes[i];
 
         node->cost = INT_MAX;
         node->visited = false;
-        node->nextCosts = (int*)malloc(N * sizeof(int));
-        for (int j = 0; j < N; ++j)
+        node->nextCosts = (int*)malloc(n * sizeof(int));
+        for (int j = 0; j < n; ++j)
         {
             node->nextCosts[j] = INT_MAX;
         }
@@ -59,13 +59,13 @@ void dijkstra(int start)
 {
     nodes[start].cost = 0;
 
-    int n = N;
+    int n = n;
     while (n-- > 0)
     {
         int closestIndex = -1;
         int min = INT_MAX;
 
-        for (int i = 0; i < N; ++i)
+        for (int i = 0; i < n; ++i)
         {
             Node* node = &nodes[i];
             if (node->visited) continue;
@@ -84,7 +84,7 @@ void dijkstra(int start)
         closest->visited = true;
 
         int* nextCosts = closest->nextCosts;
-        for (int i = 0; i < N; ++i)
+        for (int i = 0; i < n; ++i)
         {
             if (closest->nextCosts[i] == INT_MAX) continue;
 
@@ -118,7 +118,7 @@ using namespace std;
 int solution(int n, vector<vector<int> > road_cpp, int K)
 {
     // toC
-    N = n;
+    n = n;
     int roadCount = road_cpp.size();
     road* roads = (road*)malloc(roadCount * sizeof(road));
 
@@ -138,7 +138,7 @@ int solution(int n, vector<vector<int> > road_cpp, int K)
     dijkstra(0);
 
     int answer = 0;
-    for (int i = 0; i < N; ++i)
+    for (int i = 0; i < n; ++i)
     {
         //printf("%d : %d\n", i + 1, nodes[i].cost);
 

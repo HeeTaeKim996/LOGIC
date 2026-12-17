@@ -120,6 +120,9 @@
     <ClInclude Include="1_2.Dijkstra.h">
       <Filter>Source Files\005.Graph</Filter>
     </ClInclude>
+    <ClInclude Include="3.Calender.h">
+      <Filter>Source Files\999.ETC</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="cpp.hint" />

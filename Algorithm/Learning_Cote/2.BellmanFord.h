@@ -25,16 +25,16 @@ void node_init(Node* node, int n)
 Node* nodes;
 typedef int road[3];
 
-int N;
+int n;
 
 // 문제마다 코드 다름
 void initializeNodes(road* roads, int roadCount)
 {
-    nodes = (Node*)malloc(sizeof(Node) * N);
+    nodes = (Node*)malloc(sizeof(Node) * n);
 
-    for (int i = 0; i < N; ++i)
+    for (int i = 0; i < n; ++i)
     {
-        node_init(&nodes[i], N);
+        node_init(&nodes[i], n);
     }
 
     for (int i = 0; i < roadCount; ++i)
@@ -65,15 +65,15 @@ void bellmanFord(int start)
 {
     nodes[start].cost = 0;
 
-    int n = N;
+    int n = n;
     while (n-- > 0)
     {
-        for (int i = 0; i < N; ++i)
+        for (int i = 0; i < n; ++i)
         {
             Node* node = &nodes[i];
             if (node->cost == INT_MAX) continue;
 
-            for (int j = 0; j < N; ++j)
+            for (int j = 0; j < n; ++j)
             {
                 int nextCost = node->nextCosts[j];
                 if (nextCost == INT_MAX) continue;
@@ -90,10 +90,10 @@ void bellmanFord(int start)
 
 
     // + 음의 순환이 있는지 확인
-    for (int i = 0; i < N; ++i)
+    for (int i = 0; i < n; ++i)
     {
         Node* node = &nodes[i];
-        for (int j = 0; j < N; ++j)
+        for (int j = 0; j < n; ++j)
         {
             int nextCost = node->nextCosts[j];
             if (nextCost == INT_MAX) continue;
@@ -129,7 +129,7 @@ int solution(int n, vector<vector<int> > road_cpp, int K)
     }
 
 
-    N = n;
+    n = n;
     initializeNodes(roads, roadCount);
 
 
@@ -138,7 +138,7 @@ int solution(int n, vector<vector<int> > road_cpp, int K)
 
 
     int answer = 0;
-    for (int i = 0; i < N; ++i)
+    for (int i = 0; i < n; ++i)
     {
         //printf("%d : %d\n", i + 1, nodes[i].cost);
         if (nodes[i].cost <= K)

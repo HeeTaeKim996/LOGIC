@@ -90,14 +90,15 @@ void node_free(Node* node)
 }
 
 
-int N;
+int n;
 typedef int road[3];
 Node* nodes;
 
 
+// 프로그래머스 배달 문제에는 road 지만, OSPF 에서는 LSDB 가 들어오겠지
 void initialize(int n, road* roads, int roadCount)
 {
-    N = n;
+    n = n;
     nodes = (Node*)malloc(n * sizeof(Node));
 
     for (int i = 0; i < n; ++i)
@@ -219,7 +220,7 @@ void heap_pop(Node** offset, int lastChild)
 
 void dijkstra(int start)
 {
-    Node** offset = (Node**)malloc(N * sizeof(Node*));
+    Node** offset = (Node**)malloc(n * sizeof(Node*));
 
 
     Node* startNode = &nodes[start];
@@ -387,7 +388,7 @@ int solution(int n, vector<vector<int> > road_cpp, int K)
 
 
     int answer = 0;
-    for (int i = 0; i < N; ++i)
+    for (int i = 0; i < n; ++i)
     {
         if (nodes[i].cost <= K) ++answer;
         node_free(&nodes[i]);
