@@ -167,6 +167,8 @@
     <ClInclude Include="4.HuffmanCoding.h" />
     <ClInclude Include="2.BinaryCycleChecker.h" />
     <ClInclude Include="3.SECyclerChecker.h" />
+    <ClInclude Include="5.nCr_nHr.h" />
+    <ClInclude Include="6.isPrime.h" />
     <ClInclude Include="RIP.h" />
     <ClInclude Include="Sort.h" />
     <ClInclude Include="use_priority_queue.h" />

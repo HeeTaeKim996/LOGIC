@@ -113,11 +113,23 @@
     <Filter Include="Source Files\C\4.Graph">
       <UniqueIdentifier>{2cbb775a-c27c-4931-9ba4-6da6c70a99a9}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\C\5.백트래킹_DP_Greedy">
+    <Filter Include="Source Files\C\5.Array">
+      <UniqueIdentifier>{8f5c0b8d-37de-46d1-b583-f14f5eda301f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\C\6.백트래킹_DP_Greedy">
       <UniqueIdentifier>{4385dda5-31d8-449e-a5b3-e3225b21975c}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\C\5.백트래킹_DP_Greedy\3.Greedy">
+    <Filter Include="Source Files\C\6.백트래킹_DP_Greedy\3.Greedy">
       <UniqueIdentifier>{de3ea1ab-3355-4cdc-92eb-b1fc8bbf47bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\C\5.Array\1.최단거리_bfs">
+      <UniqueIdentifier>{05c4a3db-b74d-401c-9f96-de04b1ee57e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\C\5.Array\2.imos">
+      <UniqueIdentifier>{1147adb7-4099-47b7-9745-2461580b3f47}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\C\999.기타">
+      <UniqueIdentifier>{7d7ef915-bd18-4afa-a367-5bca9169d096}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
@@ -184,12 +196,6 @@
     <ClCompile Include="11.그래프.알고리즘_최단거리_Bfs_다차원.cpp">
       <Filter>Source Files\C++\11.그래프\알고리즘</Filter>
     </ClCompile>
-    <ClCompile Include="999.기타_1_Combination.cpp">
-      <Filter>Source Files\C++\999.기타</Filter>
-    </ClCompile>
-    <ClCompile Include="999.기타_2_CombinationWithRepetition.cpp">
-      <Filter>Source Files\C++\999.기타</Filter>
-    </ClCompile>
     <ClCompile Include="04.필수문법_5_priority_queue.cpp">
       <Filter>Source Files\C++\04. 필수문법</Filter>
     </ClCompile>
@@ -201,12 +207,6 @@
     </ClCompile>
     <ClCompile Include="13.시뮬레이션.실습_3_달팽이수열.cpp">
       <Filter>Source Files\C++\13.시뮬레이션\실습</Filter>
-    </ClCompile>
-    <ClCompile Include="999.기타_3_nCr_nHr.cpp">
-      <Filter>Source Files\C++\999.기타</Filter>
-    </ClCompile>
-    <ClCompile Include="999.기타_4_IsPrime.cpp">
-      <Filter>Source Files\C++\999.기타</Filter>
     </ClCompile>
     <ClCompile Include="09.트리.필요알고리즘.cpp">
       <Filter>Source Files\C++\09.트리</Filter>
@@ -229,9 +229,6 @@
     <ClCompile Include="PracticeSheet.h">
       <Filter>Source Files\C</Filter>
     </ClCompile>
-    <ClCompile Include="main.c">
-      <Filter>Source Files\C</Filter>
-    </ClCompile>
     <ClCompile Include="stack.c">
       <Filter>Source Files\C\1.DataStructure\1.stack</Filter>
     </ClCompile>
@@ -240,6 +237,9 @@
     </ClCompile>
     <ClCompile Include="unordered_set.c">
       <Filter>Source Files\C\1.DataStructure\4.set</Filter>
+    </ClCompile>
+    <ClCompile Include="main.c">
+      <Filter>Source Files\C</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -289,7 +289,7 @@
       <Filter>Source Files\C\3.set</Filter>
     </Text>
     <Text Include="정리.txt">
-      <Filter>Source Files\C\5.백트래킹_DP_Greedy</Filter>
+      <Filter>Source Files\C\6.백트래킹_DP_Greedy</Filter>
     </Text>
   </ItemGroup>
   <ItemGroup>
@@ -325,11 +325,17 @@
     <ClInclude Include="2.BellmanFord.h">
       <Filter>Source Files\C\4.Graph</Filter>
     </ClInclude>
-    <ClInclude Include="3.%28bfs%29ShortestPath.h">
-      <Filter>Source Files\C\4.Graph</Filter>
-    </ClInclude>
     <ClInclude Include="1.큰수만들기.h">
-      <Filter>Source Files\C\5.백트래킹_DP_Greedy\3.Greedy</Filter>
+      <Filter>Source Files\C\6.백트래킹_DP_Greedy\3.Greedy</Filter>
+    </ClInclude>
+    <ClInclude Include="최단거리bfs.h">
+      <Filter>Source Files\C\5.Array\1.최단거리_bfs</Filter>
+    </ClInclude>
+    <ClInclude Include="1.imos_2차원.h">
+      <Filter>Source Files\C\5.Array\2.imos</Filter>
+    </ClInclude>
+    <ClInclude Include="1.엑셀넘버링.h">
+      <Filter>Source Files\C\999.기타</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

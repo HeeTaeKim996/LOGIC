@@ -3,20 +3,51 @@
   "WorkspaceRootPath": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\PracticeSheet.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\\uC815\uB9AC.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\\uC815\uB9AC.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\PracticeSheet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.imos_2\uCC28\uC6D0.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\1.imos_2\uCC28\uC6D0.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.\uC5D1\uC140\uB118\uBC84\uB9C1.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\1.\uC5D1\uC140\uB118\uBC84\uB9C1.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9162A95E-1650-4B92-8BF2-C71AC52F5FC5}|Algorithm\\Algorithm.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\6.isPrime.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9162A95E-1650-4B92-8BF2-C71AC52F5FC5}|Algorithm\\Algorithm.vcxproj|solutionrelative:Algorithm\\6.isPrime.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9162A95E-1650-4B92-8BF2-C71AC52F5FC5}|Algorithm\\Algorithm.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\5.nCr_nHr.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9162A95E-1650-4B92-8BF2-C71AC52F5FC5}|Algorithm\\Algorithm.vcxproj|solutionrelative:Algorithm\\5.nCr_nHr.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\PracticeSheet.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\PROGRAM FILES (X86)\\WINDOWS KITS\\10\\INCLUDE\\10.0.22621.0\\UCRT\\STDIO.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\\uC815\uB9AC.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\\uC815\uB9AC.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\2.bsearch.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -51,36 +82,8 @@
       "RelativeMoniker": "D:0:0:{9162A95E-1650-4B92-8BF2-C71AC52F5FC5}|Algorithm\\Algorithm.vcxproj|solutionrelative:Algorithm\\2.EuclidianAlgorithms.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\3.(bfs)ShortestPath.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\3.(bfs)ShortestPath.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9162A95E-1650-4B92-8BF2-C71AC52F5FC5}|Algorithm\\Algorithm.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\4.HuffmanCoding.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{9162A95E-1650-4B92-8BF2-C71AC52F5FC5}|Algorithm\\Algorithm.vcxproj|solutionrelative:Algorithm\\4.HuffmanCoding.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_4_IsPrime.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\999.\uAE30\uD0C0_4_IsPrime.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_3_nCr_nHr.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\999.\uAE30\uD0C0_3_nCr_nHr.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_2_CombinationWithRepetition.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\999.\uAE30\uD0C0_2_CombinationWithRepetition.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_1_Combination.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\999.\uAE30\uD0C0_1_Combination.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\13.\uC2DC\uBBAC\uB808\uC774\uC158.\uC2E4\uC2B5_1_\uD589\uB82C\uD68C\uC804.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -195,10 +198,6 @@
       "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\unordered_set.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\PracticeSheet.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\10.1_\uC9D1\uD569_\uC9D1\uD569\uAC1C\uC694\uCF54\uB4DC.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{B72B0415-8588-4714-8369-AB5565CE9E13}|Learning_Cote\\Learning_Cote.vcxproj|solutionrelative:Learning_Cote\\10.1_\uC9D1\uD569_\uC9D1\uD569\uAC1C\uC694\uCF54\uB4DC.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -253,9 +252,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9162A95E-1650-4B92-8BF2-C71AC52F5FC5}|Algorithm\\Algorithm.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\Sort.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{9162A95E-1650-4B92-8BF2-C71AC52F5FC5}|Algorithm\\Algorithm.vcxproj|solutionrelative:Algorithm\\Sort.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\ucrt\\stdio.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9162A95E-1650-4B92-8BF2-C71AC52F5FC5}|Algorithm\\Algorithm.vcxproj|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\Sort.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -408,6 +404,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\libs\\001.STLContainer\\public\\HashTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Algorithm\\libs\\001.STLContainer\\public\\HashTable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\3.(bfs)ShortestPath.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Learning_Cote\\3.(bfs)ShortestPath.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -417,35 +417,62 @@
       "DocumentGroups": [
         {
           "DockedWidth": 243,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "15.DP_\uC815\uB9AC.txt",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\15.DP_\uC815\uB9AC.txt",
-              "RelativeDocumentMoniker": "Learning_Cote\\15.DP_\uC815\uB9AC.txt",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\15.DP_\uC815\uB9AC.txt",
-              "RelativeToolTip": "Learning_Cote\\15.DP_\uC815\uB9AC.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABCAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2025-11-04T06:36:29.007Z"
+              "DocumentIndex": 5,
+              "Title": "999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp",
+              "RelativeDocumentMoniker": "Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp",
+              "RelativeToolTip": "Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-23T10:48:34.268Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "16.Greedy\uC815\uB9AC.txt",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\16.Greedy\uC815\uB9AC.txt",
-              "RelativeDocumentMoniker": "Learning_Cote\\16.Greedy\uC815\uB9AC.txt",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\16.Greedy\uC815\uB9AC.txt",
-              "RelativeToolTip": "Learning_Cote\\16.Greedy\uC815\uB9AC.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABBAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-08-31T01:37:15.993Z"
+              "Title": "999.\uAE30\uD0C0_5_ImosMethod.cpp",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp",
+              "RelativeDocumentMoniker": "Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp",
+              "RelativeToolTip": "Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-09T04:55:12.376Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\main.c",
+              "RelativeDocumentMoniker": "Learning_Cote\\main.c",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\main.c",
+              "RelativeToolTip": "Learning_Cote\\main.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-11-23T10:49:41.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "summary.txt",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\summary.txt",
+              "RelativeDocumentMoniker": "Learning_Cote\\summary.txt",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\summary.txt",
+              "RelativeToolTip": "Learning_Cote\\summary.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-05T11:09:54.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "14_16\uC815\uB9AC.txt",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\14_16\uC815\uB9AC.txt",
               "RelativeDocumentMoniker": "Learning_Cote\\14_16\uC815\uB9AC.txt",
@@ -457,33 +484,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "summary.txt",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\summary.txt",
-              "RelativeDocumentMoniker": "Learning_Cote\\summary.txt",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\summary.txt",
-              "RelativeToolTip": "Learning_Cote\\summary.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "16.Greedy\uC815\uB9AC.txt",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\16.Greedy\uC815\uB9AC.txt",
+              "RelativeDocumentMoniker": "Learning_Cote\\16.Greedy\uC815\uB9AC.txt",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\16.Greedy\uC815\uB9AC.txt",
+              "RelativeToolTip": "Learning_Cote\\16.Greedy\uC815\uB9AC.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-12-05T11:09:54.277Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-31T01:37:15.993Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "main.c",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\main.c",
-              "RelativeDocumentMoniker": "Learning_Cote\\main.c",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\main.c",
-              "RelativeToolTip": "Learning_Cote\\main.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-11-23T10:49:41.317Z",
-              "EditorCaption": ""
+              "DocumentIndex": 16,
+              "Title": "15.DP_\uC815\uB9AC.txt",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\15.DP_\uC815\uB9AC.txt",
+              "RelativeDocumentMoniker": "Learning_Cote\\15.DP_\uC815\uB9AC.txt",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\15.DP_\uC815\uB9AC.txt",
+              "RelativeToolTip": "Learning_Cote\\15.DP_\uC815\uB9AC.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-04T06:36:29.007Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 17,
               "Title": "12.\uBC31\uD2B8\uB798\uD0B9_\uC815\uB9AC.txt",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\12.\uBC31\uD2B8\uB798\uD0B9_\uC815\uB9AC.txt",
               "RelativeDocumentMoniker": "Learning_Cote\\12.\uBC31\uD2B8\uB798\uD0B9_\uC815\uB9AC.txt",
@@ -495,7 +520,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 18,
               "Title": "1.BinarySearch.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\1.BinarySearch.h",
               "RelativeDocumentMoniker": "Algorithm\\1.BinarySearch.h",
@@ -507,7 +532,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 19,
               "Title": "2.EuclidianAlgorithms.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\2.EuclidianAlgorithms.h",
               "RelativeDocumentMoniker": "Algorithm\\2.EuclidianAlgorithms.h",
@@ -519,7 +544,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 20,
               "Title": "4.HuffmanCoding.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\4.HuffmanCoding.h",
               "RelativeDocumentMoniker": "Algorithm\\4.HuffmanCoding.h",
@@ -531,79 +556,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp",
-              "RelativeDocumentMoniker": "Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp",
-              "RelativeToolTip": "Learning_Cote\\999.\uAE30\uD0C0_6_\uC5D1\uC140\uCEEC\uB7FC\uB118\uBC84\uB9C1.cpp",
-              "ViewState": "AgIAACgAAAAAAAAAAAD4vwAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-23T10:48:34.268Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "999.\uAE30\uD0C0_5_ImosMethod.cpp",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp",
-              "RelativeDocumentMoniker": "Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp",
-              "RelativeToolTip": "Learning_Cote\\999.\uAE30\uD0C0_5_ImosMethod.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-11-09T04:55:12.376Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "999.\uAE30\uD0C0_4_IsPrime.cpp",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_4_IsPrime.cpp",
-              "RelativeDocumentMoniker": "Learning_Cote\\999.\uAE30\uD0C0_4_IsPrime.cpp",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_4_IsPrime.cpp",
-              "RelativeToolTip": "Learning_Cote\\999.\uAE30\uD0C0_4_IsPrime.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-11-07T06:32:25.694Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "999.\uAE30\uD0C0_3_nCr_nHr.cpp",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_3_nCr_nHr.cpp",
-              "RelativeDocumentMoniker": "Learning_Cote\\999.\uAE30\uD0C0_3_nCr_nHr.cpp",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_3_nCr_nHr.cpp",
-              "RelativeToolTip": "Learning_Cote\\999.\uAE30\uD0C0_3_nCr_nHr.cpp",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-11-04T00:21:45.171Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "999.\uAE30\uD0C0_2_CombinationWithRepetition.cpp",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_2_CombinationWithRepetition.cpp",
-              "RelativeDocumentMoniker": "Learning_Cote\\999.\uAE30\uD0C0_2_CombinationWithRepetition.cpp",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_2_CombinationWithRepetition.cpp",
-              "RelativeToolTip": "Learning_Cote\\999.\uAE30\uD0C0_2_CombinationWithRepetition.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-11-02T08:45:48.525Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "999.\uAE30\uD0C0_1_Combination.cpp",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_1_Combination.cpp",
-              "RelativeDocumentMoniker": "Learning_Cote\\999.\uAE30\uD0C0_1_Combination.cpp",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\999.\uAE30\uD0C0_1_Combination.cpp",
-              "RelativeToolTip": "Learning_Cote\\999.\uAE30\uD0C0_1_Combination.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-10-23T03:43:15.435Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "13.\uC2DC\uBBAC\uB808\uC774\uC158.\uC2E4\uC2B5_1_\uD589\uB82C\uD68C\uC804.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\13.\uC2DC\uBBAC\uB808\uC774\uC158.\uC2E4\uC2B5_1_\uD589\uB82C\uD68C\uC804.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\13.\uC2DC\uBBAC\uB808\uC774\uC158.\uC2E4\uC2B5_1_\uD589\uB82C\uD68C\uC804.cpp",
@@ -615,7 +568,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "13.\uC2DC\uBBAC\uB808\uC774\uC158.\uC2E4\uC2B5_3_\uB2EC\uD33D\uC774\uC218\uC5F4.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\13.\uC2DC\uBBAC\uB808\uC774\uC158.\uC2E4\uC2B5_3_\uB2EC\uD33D\uC774\uC218\uC5F4.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\13.\uC2DC\uBBAC\uB808\uC774\uC158.\uC2E4\uC2B5_3_\uB2EC\uD33D\uC774\uC218\uC5F4.cpp",
@@ -627,7 +580,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "13.\uC2DC\uBBAC\uB808\uC774\uC158.\uC2E4\uC2B5_2_\uD589\uB82C\uACF1_\uD589\uB82C\uC804\uCE58.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\13.\uC2DC\uBBAC\uB808\uC774\uC158.\uC2E4\uC2B5_2_\uD589\uB82C\uACF1_\uD589\uB82C\uC804\uCE58.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\13.\uC2DC\uBBAC\uB808\uC774\uC158.\uC2E4\uC2B5_2_\uD589\uB82C\uACF1_\uD589\uB82C\uC804\uCE58.cpp",
@@ -639,7 +592,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uCD5C\uB2E8\uAC70\uB9AC_Bfs_\uB2E4\uCC28\uC6D0.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uCD5C\uB2E8\uAC70\uB9AC_Bfs_\uB2E4\uCC28\uC6D0.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uCD5C\uB2E8\uAC70\uB9AC_Bfs_\uB2E4\uCC28\uC6D0.cpp",
@@ -651,7 +604,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "priority_queue.c",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\priority_queue.c",
               "RelativeDocumentMoniker": "Learning_Cote\\priority_queue.c",
@@ -663,7 +616,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uCD5C\uB2E8\uAC70\uB9AC_Bfs.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uCD5C\uB2E8\uAC70\uB9AC_Bfs.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uCD5C\uB2E8\uAC70\uB9AC_Bfs.cpp",
@@ -675,7 +628,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "12.\uC815\uB82C \uC815\uB9AC.txt",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\12.\uC815\uB82C \uC815\uB9AC.txt",
               "RelativeDocumentMoniker": "Learning_Cote\\12.\uC815\uB82C \uC815\uB9AC.txt",
@@ -687,7 +640,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uAE30\uBCF8.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uAE30\uBCF8.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uAE30\uBCF8.cpp",
@@ -699,7 +652,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "2.BellmanFord.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\2.BellmanFord.h",
               "RelativeDocumentMoniker": "Algorithm\\2.BellmanFord.h",
@@ -711,7 +664,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uB2E4\uC775\uC2A4\uD2B8\uB77C\uC54C\uACE0\uB9AC\uC998.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uB2E4\uC775\uC2A4\uD2B8\uB77C\uC54C\uACE0\uB9AC\uC998.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uB2E4\uC775\uC2A4\uD2B8\uB77C\uC54C\uACE0\uB9AC\uC998.cpp",
@@ -723,7 +676,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 38,
               "Title": "11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uBC38\uB9CC\uD3EC\uB4DC\uC54C\uACE0\uB9AC\uC998.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uBC38\uB9CC\uD3EC\uB4DC\uC54C\uACE0\uB9AC\uC998.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\11.\uADF8\uB798\uD504.\uC54C\uACE0\uB9AC\uC998_\uBC38\uB9CC\uD3EC\uB4DC\uC54C\uACE0\uB9AC\uC998.cpp",
@@ -735,7 +688,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 41,
               "Title": "3.SECyclerChecker.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\3.SECyclerChecker.h",
               "RelativeDocumentMoniker": "Algorithm\\3.SECyclerChecker.h",
@@ -747,7 +700,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 39,
               "Title": "main.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\main.cpp",
               "RelativeDocumentMoniker": "Algorithm\\main.cpp",
@@ -759,7 +712,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 44,
               "Title": "2.BinaryCycleChecker.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\2.BinaryCycleChecker.h",
               "RelativeDocumentMoniker": "Algorithm\\2.BinaryCycleChecker.h",
@@ -771,7 +724,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 42,
               "Title": "1.CycleChecker.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\1.CycleChecker.h",
               "RelativeDocumentMoniker": "Algorithm\\1.CycleChecker.h",
@@ -783,7 +736,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 45,
               "Title": "Array.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\Array.cpp",
               "RelativeDocumentMoniker": "Algorithm\\Array.cpp",
@@ -795,7 +748,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 47,
               "Title": "10.2_Kruskal_Algorithm.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\10.2_Kruskal_Algorithm.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\10.2_Kruskal_Algorithm.cpp",
@@ -807,7 +760,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 48,
               "Title": "unordered_set.c",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\unordered_set.c",
               "RelativeDocumentMoniker": "Learning_Cote\\unordered_set.c",
@@ -963,7 +916,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 65,
               "Title": "3.1.StringMatch.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\3.1.StringMatch.h",
               "RelativeDocumentMoniker": "Algorithm\\3.1.StringMatch.h",
@@ -975,7 +928,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 63,
               "Title": "Sort.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\Sort.h",
               "RelativeDocumentMoniker": "Algorithm\\Sort.h",
@@ -999,7 +952,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 64,
               "Title": "3.2.Trie.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\3.2.Trie.h",
               "RelativeDocumentMoniker": "Algorithm\\3.2.Trie.h",
@@ -1011,7 +964,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 69,
               "Title": "cpp.hint",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\cpp.hint",
               "RelativeDocumentMoniker": "Algorithm\\cpp.hint",
@@ -1023,7 +976,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 71,
               "Title": "04.\uD544\uC218\uBB38\uBC95_5_priority_queue.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\04.\uD544\uC218\uBB38\uBC95_5_priority_queue.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\04.\uD544\uC218\uBB38\uBC95_5_priority_queue.cpp",
@@ -1035,7 +988,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 75,
               "Title": "04.\uD544\uC218\uBB38\uBC95_1_\uBB38\uC790\uC5F4_\uAE30\uBCF8\uBB38\uBC95.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\04.\uD544\uC218\uBB38\uBC95_1_\uBB38\uC790\uC5F4_\uAE30\uBCF8\uBB38\uBC95.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\04.\uD544\uC218\uBB38\uBC95_1_\uBB38\uC790\uC5F4_\uAE30\uBCF8\uBB38\uBC95.cpp",
@@ -1047,7 +1000,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 77,
+              "DocumentIndex": 76,
               "Title": "04.\uD544\uC218\uBB38\uBC95_3_\uBCA1\uD130_\uC14B_\uB9F5.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\04.\uD544\uC218\uBB38\uBC95_3_\uBCA1\uD130_\uC14B_\uB9F5.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\04.\uD544\uC218\uBB38\uBC95_3_\uBCA1\uD130_\uC14B_\uB9F5.cpp",
@@ -1059,7 +1012,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 81,
+              "DocumentIndex": 80,
               "Title": "07.\uD050.\uC2E4\uC2B5_1_\uC694\uC138\uD478\uC2A4\uBB38\uC81C.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\07.\uD050.\uC2E4\uC2B5_1_\uC694\uC138\uD478\uC2A4\uBB38\uC81C.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\07.\uD050.\uC2E4\uC2B5_1_\uC694\uC138\uD478\uC2A4\uBB38\uC81C.cpp",
@@ -1071,7 +1024,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 80,
+              "DocumentIndex": 79,
               "Title": "\uC2E4\uC2B5_\uD050.text",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\\uC2E4\uC2B5_\uD050.text",
               "RelativeDocumentMoniker": "Learning_Cote\\\uC2E4\uC2B5_\uD050.text",
@@ -1083,7 +1036,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 79,
+              "DocumentIndex": 78,
               "Title": "05.\uBC30\uC5F4.\uC2E4\uC2B5_1_\uBC30\uC5F4_\uC815\uB82C\uD558\uAE30.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\05.\uBC30\uC5F4.\uC2E4\uC2B5_1_\uBC30\uC5F4_\uC815\uB82C\uD558\uAE30.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\05.\uBC30\uC5F4.\uC2E4\uC2B5_1_\uBC30\uC5F4_\uC815\uB82C\uD558\uAE30.cpp",
@@ -1095,7 +1048,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 82,
+              "DocumentIndex": 81,
               "Title": "04.\uD544\uC218\uBB38\uBC95_2_\uC774\uD130\uB808\uC774\uD130.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\04.\uD544\uC218\uBB38\uBC95_2_\uC774\uD130\uB808\uC774\uD130.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\04.\uD544\uC218\uBB38\uBC95_2_\uC774\uD130\uB808\uC774\uD130.cpp",
@@ -1107,7 +1060,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 83,
+              "DocumentIndex": 82,
               "Title": "Array.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\Array.h",
               "RelativeDocumentMoniker": "Algorithm\\Array.h",
@@ -1119,7 +1072,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 84,
+              "DocumentIndex": 83,
               "Title": "FixedArray.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\FixedArray.h",
               "RelativeDocumentMoniker": "Algorithm\\FixedArray.h",
@@ -1131,7 +1084,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 85,
+              "DocumentIndex": 84,
               "Title": "use_unordered_set.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\use_unordered_set.h",
               "RelativeDocumentMoniker": "Algorithm\\use_unordered_set.h",
@@ -1143,7 +1096,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 87,
+              "DocumentIndex": 86,
               "Title": "use_priority_queue.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\use_priority_queue.h",
               "RelativeDocumentMoniker": "Algorithm\\use_priority_queue.h",
@@ -1155,7 +1108,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 88,
+              "DocumentIndex": 87,
               "Title": "MemoryTracker.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\ArithemeticInterpreter\\public\\MemoryTracker.h",
               "RelativeDocumentMoniker": "ArithemeticInterpreter\\public\\MemoryTracker.h",
@@ -1167,7 +1120,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 86,
+              "DocumentIndex": 85,
               "Title": "001.STLContainer_AllSet.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\001.STLContainer_AllSet.h",
               "RelativeDocumentMoniker": "Algorithm\\001.STLContainer_AllSet.h",
@@ -1179,7 +1132,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 90,
+              "DocumentIndex": 89,
               "Title": "use_vector.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\use_vector.h",
               "RelativeDocumentMoniker": "Algorithm\\use_vector.h",
@@ -1191,7 +1144,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 89,
+              "DocumentIndex": 88,
               "Title": "MemoryTracker.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\ArithemeticInterpreter\\private\\MemoryTracker.cpp",
               "RelativeDocumentMoniker": "ArithemeticInterpreter\\private\\MemoryTracker.cpp",
@@ -1203,7 +1156,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 101,
+              "DocumentIndex": 100,
               "Title": "HashTable.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\libs\\001.STLContainer\\public\\HashTable.h",
               "RelativeDocumentMoniker": "Algorithm\\libs\\001.STLContainer\\public\\HashTable.h",
@@ -1215,7 +1168,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 92,
+              "DocumentIndex": 91,
               "Title": "\uC9D1\uD569_\uC815\uB9AC.txt",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\\uC9D1\uD569_\uC815\uB9AC.txt",
               "RelativeDocumentMoniker": "Learning_Cote\\\uC9D1\uD569_\uC815\uB9AC.txt",
@@ -1227,7 +1180,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 95,
+              "DocumentIndex": 94,
               "Title": "\uC2E4\uC2B5\uC815\uB9AC_\uC2A4\uD0DD.txt",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\\uC2E4\uC2B5\uC815\uB9AC_\uC2A4\uD0DD.txt",
               "RelativeDocumentMoniker": "Learning_Cote\\\uC2E4\uC2B5\uC815\uB9AC_\uC2A4\uD0DD.txt",
@@ -1239,7 +1192,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 91,
+              "DocumentIndex": 90,
               "Title": "09.\uD2B8\uB9AC.\uD544\uC694\uC54C\uACE0\uB9AC\uC998.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\09.\uD2B8\uB9AC.\uD544\uC694\uC54C\uACE0\uB9AC\uC998.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\09.\uD2B8\uB9AC.\uD544\uC694\uC54C\uACE0\uB9AC\uC998.cpp",
@@ -1251,7 +1204,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 94,
+              "DocumentIndex": 93,
               "Title": "07.\uD050.\uD544\uC218\uBB38\uBC95.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\07.\uD050.\uD544\uC218\uBB38\uBC95.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\07.\uD050.\uD544\uC218\uBB38\uBC95.cpp",
@@ -1263,7 +1216,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 93,
+              "DocumentIndex": 92,
               "Title": "\uD2B8\uB9AC_\uC815\uB9AC.txt",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\\uD2B8\uB9AC_\uC815\uB9AC.txt",
               "RelativeDocumentMoniker": "Learning_Cote\\\uD2B8\uB9AC_\uC815\uB9AC.txt",
@@ -1275,7 +1228,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 96,
+              "DocumentIndex": 95,
               "Title": "06.\uC2A4\uD0DD.\uC2E4\uC2B5_1_\uAD04\uD638_\uC9DD_\uB9DE\uCD94\uAE30.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\06.\uC2A4\uD0DD.\uC2E4\uC2B5_1_\uAD04\uD638_\uC9DD_\uB9DE\uCD94\uAE30.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\06.\uC2A4\uD0DD.\uC2E4\uC2B5_1_\uAD04\uD638_\uC9DD_\uB9DE\uCD94\uAE30.cpp",
@@ -1287,7 +1240,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 97,
+              "DocumentIndex": 96,
               "Title": "06.\uC2A4\uD0DD_\uC2E4\uC2B5_2_10\uC9C4\uC218\uB97C_2\uC9C4\uC218\uB85C_\uBCC0\uD658\uD558\uAE30.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\06.\uC2A4\uD0DD_\uC2E4\uC2B5_2_10\uC9C4\uC218\uB97C_2\uC9C4\uC218\uB85C_\uBCC0\uD658\uD558\uAE30.cpp",
               "RelativeDocumentMoniker": "Learning_Cote\\06.\uC2A4\uD0DD_\uC2E4\uC2B5_2_10\uC9C4\uC218\uB97C_2\uC9C4\uC218\uB85C_\uBCC0\uD658\uD558\uAE30.cpp",
@@ -1299,7 +1252,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 100,
+              "DocumentIndex": 99,
               "Title": "Node.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\ArithemeticInterpreter\\public\\Node.h",
               "RelativeDocumentMoniker": "ArithemeticInterpreter\\public\\Node.h",
@@ -1311,7 +1264,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 99,
+              "DocumentIndex": 98,
               "Title": "Parser.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\ArithemeticInterpreter\\public\\Parser.h",
               "RelativeDocumentMoniker": "ArithemeticInterpreter\\public\\Parser.h",
@@ -1323,7 +1276,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 98,
+              "DocumentIndex": 97,
               "Title": "main.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\ArithemeticInterpreter\\private\\main.cpp",
               "RelativeDocumentMoniker": "ArithemeticInterpreter\\private\\main.cpp",
@@ -1342,31 +1295,84 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "1.\uD070\uC218\uB9CC\uB4E4\uAE30.h",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h",
-              "RelativeDocumentMoniker": "Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h",
-              "RelativeToolTip": "Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
+              "Title": "PracticeSheet.h",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.h",
+              "RelativeDocumentMoniker": "Learning_Cote\\PracticeSheet.h",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.h",
+              "RelativeToolTip": "Learning_Cote\\PracticeSheet.h",
+              "ViewState": "AgIAADgAAAAAAAAAAAArwGcAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-17T07:52:59.295Z",
+              "WhenOpened": "2026-12-20T08:01:19.765Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "3.(bfs)ShortestPath.h",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\3.(bfs)ShortestPath.h",
-              "RelativeDocumentMoniker": "Learning_Cote\\3.(bfs)ShortestPath.h",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\3.(bfs)ShortestPath.h",
-              "RelativeToolTip": "Learning_Cote\\3.(bfs)ShortestPath.h",
-              "ViewState": "AgIAAHMAAAAAAAAAAAAlwI4AAAAHAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "1.\uC5D1\uC140\uB118\uBC84\uB9C1.h",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.\uC5D1\uC140\uB118\uBC84\uB9C1.h",
+              "RelativeDocumentMoniker": "Learning_Cote\\1.\uC5D1\uC140\uB118\uBC84\uB9C1.h",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.\uC5D1\uC140\uB118\uBC84\uB9C1.h",
+              "RelativeToolTip": "Learning_Cote\\1.\uC5D1\uC140\uB118\uBC84\uB9C1.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-13T08:54:52.68Z"
+              "WhenOpened": "2026-12-20T08:00:22.935Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 4,
+              "Title": "6.isPrime.h",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\6.isPrime.h",
+              "RelativeDocumentMoniker": "Algorithm\\6.isPrime.h",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\6.isPrime.h",
+              "RelativeToolTip": "Algorithm\\6.isPrime.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-20T06:33:25.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "5.nCr_nHr.h",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\5.nCr_nHr.h",
+              "RelativeDocumentMoniker": "Algorithm\\5.nCr_nHr.h",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\5.nCr_nHr.h",
+              "RelativeToolTip": "Algorithm\\5.nCr_nHr.h",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-20T06:23:35.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "1.imos_2\uCC28\uC6D0.h",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.imos_2\uCC28\uC6D0.h",
+              "RelativeDocumentMoniker": "Learning_Cote\\1.imos_2\uCC28\uC6D0.h",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.imos_2\uCC28\uC6D0.h",
+              "RelativeToolTip": "Learning_Cote\\1.imos_2\uCC28\uC6D0.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-18T22:34:38.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PracticeSheet.cpp",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.cpp",
+              "RelativeDocumentMoniker": "Learning_Cote\\PracticeSheet.cpp",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.cpp",
+              "RelativeToolTip": "Learning_Cote\\PracticeSheet.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-08-29T06:35:20.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
               "Title": "1_2.Dijkstra.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\1_2.Dijkstra.h",
               "RelativeDocumentMoniker": "Algorithm\\1_2.Dijkstra.h",
@@ -1378,20 +1384,43 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PracticeSheet.h",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.h",
-              "RelativeDocumentMoniker": "Learning_Cote\\PracticeSheet.h",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.h",
-              "RelativeToolTip": "Learning_Cote\\PracticeSheet.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "stdio.h",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\ucrt\\stdio.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\ucrt\\stdio.h",
+              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\ucrt\\stdio.h",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\ucrt\\stdio.h",
+              "ViewState": "AgIAAGMCAAAAAAAAAAArwIUCAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-23T10:34:26.318Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-05T02:41:03.443Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 101,
+              "Title": "3.(bfs)ShortestPath.h",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\3.(bfs)ShortestPath.h",
+              "RelativeDocumentMoniker": "Learning_Cote\\3.(bfs)ShortestPath.h",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\3.(bfs)ShortestPath.h",
+              "RelativeToolTip": "Learning_Cote\\3.(bfs)ShortestPath.h",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAlwI4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-13T08:54:52.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "1.\uD070\uC218\uB9CC\uB4E4\uAE30.h",
+              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h",
+              "RelativeDocumentMoniker": "Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h",
+              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h",
+              "RelativeToolTip": "Learning_Cote\\1.\uD070\uC218\uB9CC\uB4E4\uAE30.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-17T07:52:59.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "\uC815\uB9AC.txt",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\\uC815\uB9AC.txt",
               "RelativeDocumentMoniker": "Learning_Cote\\\uC815\uB9AC.txt",
@@ -1399,12 +1428,11 @@
               "RelativeToolTip": "Learning_Cote\\\uC815\uB9AC.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-12-16T22:16:57.238Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-16T22:16:57.238Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "1.Dijkstra.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.Dijkstra.h",
               "RelativeDocumentMoniker": "Learning_Cote\\1.Dijkstra.h",
@@ -1416,7 +1444,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
               "Title": "2.bsearch.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\2.bsearch.h",
               "RelativeDocumentMoniker": "Learning_Cote\\2.bsearch.h",
@@ -1424,12 +1452,11 @@
               "RelativeToolTip": "Learning_Cote\\2.bsearch.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-28T07:32:13.289Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T07:32:13.289Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "2.BellmanFord.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\2.BellmanFord.h",
               "RelativeDocumentMoniker": "Learning_Cote\\2.BellmanFord.h",
@@ -1441,7 +1468,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "RIP.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\RIP.h",
               "RelativeDocumentMoniker": "Algorithm\\RIP.h",
@@ -1453,7 +1480,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "1.Dijkstra.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\1.Dijkstra.h",
               "RelativeDocumentMoniker": "Algorithm\\1.Dijkstra.h",
@@ -1465,7 +1492,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 43,
               "Title": "2.BinaryCycleChecker.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\2.BinaryCycleChecker.cpp",
               "RelativeDocumentMoniker": "Algorithm\\2.BinaryCycleChecker.cpp",
@@ -1477,7 +1504,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 46,
               "Title": "1.set.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\1.set.h",
               "RelativeDocumentMoniker": "Learning_Cote\\1.set.h",
@@ -1489,7 +1516,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 37,
               "Title": "1.CycleChecker.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\1.CycleChecker.cpp",
               "RelativeDocumentMoniker": "Algorithm\\1.CycleChecker.cpp",
@@ -1501,7 +1528,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 36,
               "Title": "2.Kruskal.txt",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\2.Kruskal.txt",
               "RelativeDocumentMoniker": "Learning_Cote\\2.Kruskal.txt",
@@ -1513,7 +1540,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 40,
               "Title": "3.SECyclerChecker.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\3.SECyclerChecker.cpp",
               "RelativeDocumentMoniker": "Algorithm\\3.SECyclerChecker.cpp",
@@ -1537,19 +1564,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "PracticeSheet.cpp",
-              "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.cpp",
-              "RelativeDocumentMoniker": "Learning_Cote\\PracticeSheet.cpp",
-              "ToolTip": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\PracticeSheet.cpp",
-              "RelativeToolTip": "Learning_Cote\\PracticeSheet.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-08-29T06:35:20.01Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 67,
               "Title": "FixedArray.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\FixedArray.cpp",
               "RelativeDocumentMoniker": "Algorithm\\FixedArray.cpp",
@@ -1561,7 +1576,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 68,
               "Title": "3.2.Trie.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\3.2.Trie.cpp",
               "RelativeDocumentMoniker": "Algorithm\\3.2.Trie.cpp",
@@ -1573,19 +1588,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
-              "Title": "stdio.h",
-              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\ucrt\\stdio.h",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\ucrt\\stdio.h",
-              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\ucrt\\stdio.h",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\ucrt\\stdio.h",
-              "ViewState": "AgIAAHMCAAAAAAAAAADwv4UCAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-05T02:41:03.443Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 66,
               "Title": "3.1.StringMatch.cpp",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Algorithm\\3.1.StringMatch.cpp",
               "RelativeDocumentMoniker": "Algorithm\\3.1.StringMatch.cpp",
@@ -1597,7 +1600,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 70,
               "Title": "3.gcd_lcm.h",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\3.gcd_lcm.h",
               "RelativeDocumentMoniker": "Learning_Cote\\3.gcd_lcm.h",
@@ -1609,7 +1612,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 75,
+              "DocumentIndex": 74,
               "Title": "set\uC815\uB9AC.txt",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\set\uC815\uB9AC.txt",
               "RelativeDocumentMoniker": "Learning_Cote\\set\uC815\uB9AC.txt",
@@ -1621,7 +1624,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 73,
               "Title": "vec.c",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\vec.c",
               "RelativeDocumentMoniker": "Learning_Cote\\vec.c",
@@ -1633,7 +1636,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 78,
+              "DocumentIndex": 77,
               "Title": "stack.c",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\stack.c",
               "RelativeDocumentMoniker": "Learning_Cote\\stack.c",
@@ -1645,7 +1648,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 72,
               "Title": "map\uC815\uB9AC.txt",
               "DocumentMoniker": "C:\\Users\\ttiig\\source\\repos\\LOGIC\\Algorithm\\Learning_Cote\\map\uC815\uB9AC.txt",
               "RelativeDocumentMoniker": "Learning_Cote\\map\uC815\uB9AC.txt",

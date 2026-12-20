@@ -123,6 +123,12 @@
     <ClInclude Include="3.Calender.h">
       <Filter>Source Files\999.ETC</Filter>
     </ClInclude>
+    <ClInclude Include="5.nCr_nHr.h">
+      <Filter>Source Files\999.ETC</Filter>
+    </ClInclude>
+    <ClInclude Include="6.isPrime.h">
+      <Filter>Source Files\999.ETC</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <None Include="cpp.hint" />
