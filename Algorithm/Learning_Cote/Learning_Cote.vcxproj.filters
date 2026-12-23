@@ -131,6 +131,12 @@
     <Filter Include="Source Files\C\999.기타">
       <UniqueIdentifier>{7d7ef915-bd18-4afa-a367-5bca9169d096}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\C\1.DataStructure\4.set\1.unordered_set">
+      <UniqueIdentifier>{e3fbb7d0-ad88-4c6c-b867-e7e8271ac01f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\C\1.DataStructure\4.set\2.ordered_set">
+      <UniqueIdentifier>{fc9c8b89-2684-488a-928e-0fe15eb4039a}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="04.필수문법_1_문자열_기본문법.cpp">
@@ -235,11 +241,11 @@
     <ClCompile Include="queue.c">
       <Filter>Source Files\C\1.DataStructure\2.queue</Filter>
     </ClCompile>
-    <ClCompile Include="unordered_set.c">
-      <Filter>Source Files\C\1.DataStructure\4.set</Filter>
-    </ClCompile>
     <ClCompile Include="main.c">
       <Filter>Source Files\C</Filter>
+    </ClCompile>
+    <ClCompile Include="uset_v2.h">
+      <Filter>Source Files\C\1.DataStructure\4.set\1.unordered_set</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -275,9 +281,6 @@
     </Text>
     <Text Include="14_16정리.txt">
       <Filter>Source Files\C++\14_16%28백트래킹_DP_Greedy%29</Filter>
-    </Text>
-    <Text Include="set정리.txt">
-      <Filter>Source Files\C\1.DataStructure\4.set</Filter>
     </Text>
     <Text Include="map정리.txt">
       <Filter>Source Files\C\1.DataStructure\5.map</Filter>
@@ -316,9 +319,6 @@
     <ClInclude Include="3.gcd_lcm.h">
       <Filter>Source Files\C\2.includes</Filter>
     </ClInclude>
-    <ClInclude Include="1.set.h">
-      <Filter>Source Files\C\3.set</Filter>
-    </ClInclude>
     <ClInclude Include="1.Dijkstra.h">
       <Filter>Source Files\C\4.Graph</Filter>
     </ClInclude>
@@ -336,6 +336,15 @@
     </ClInclude>
     <ClInclude Include="1.엑셀넘버링.h">
       <Filter>Source Files\C\999.기타</Filter>
+    </ClInclude>
+    <ClInclude Include="1.set.h">
+      <Filter>Source Files\C\3.set</Filter>
+    </ClInclude>
+    <ClInclude Include="oset.h">
+      <Filter>Source Files\C\1.DataStructure\4.set\2.ordered_set</Filter>
+    </ClInclude>
+    <ClInclude Include="uset_v1.h">
+      <Filter>Source Files\C\1.DataStructure\4.set\1.unordered_set</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

@@ -164,7 +164,7 @@
     <ClCompile Include="PracticeSheet.cpp" />
     <ClCompile Include="PracticeSheet.h" />
     <ClCompile Include="queue.c" />
-    <ClCompile Include="unordered_set.c" />
+    <ClCompile Include="uset_v2.h" />
     <ClCompile Include="stack.c" />
   </ItemGroup>
   <ItemGroup>
@@ -176,7 +176,6 @@
     <Text Include="16.Greedy정리.txt" />
     <Text Include="2.Kruskal.txt" />
     <Text Include="map정리.txt" />
-    <Text Include="set정리.txt" />
     <Text Include="sto 시리즈 정리.txt" />
     <Text Include="summary.txt" />
     <Text Include="정리.txt" />
@@ -196,6 +195,8 @@
     <ClInclude Include="1.Dijkstra.h" />
     <ClInclude Include="1.imos_2차원.h" />
     <ClInclude Include="1.엑셀넘버링.h" />
+    <ClInclude Include="oset.h" />
+    <ClInclude Include="uset_v1.h" />
     <ClInclude Include="최단거리bfs.h" />
     <ClInclude Include="1.큰수만들기.h" />
     <ClInclude Include="unordered_map.c" />

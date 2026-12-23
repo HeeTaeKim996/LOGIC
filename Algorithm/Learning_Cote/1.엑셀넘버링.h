@@ -26,19 +26,19 @@
 
 
 
-typedef unsigned long long uint64;
-typedef uint64 number;
+typedef unsigned long long int64;
+typedef int64 int64;
 
 
-number toNumber(const char* num)
+int64 toNumber(const char* num)
 {
-    number mul = 1;
+    int64 mul = 1;
     for (int i = 0; num[i + 1]; ++i)
     {
         mul *= 26;
     }
 
-    number out = 0;
+    int64 out = 0;
     for (int i = 0; num[i]; ++i)
     {
         out += (num[i] - 'a' + 1) * mul;
@@ -48,10 +48,10 @@ number toNumber(const char* num)
     return out;
 }
 
-char* toString(number num)
+char* toString(int64 num)
 {
-    number mul = 26;
-    number sum = 26;
+    int64 mul = 26;
+    int64 sum = 26;
     int n = 1;
 
     while (true)
@@ -87,19 +87,19 @@ char* toString(number num)
 
 int cmp(const void* va, const void* vb)
 {
-    return *(number*)va >= *(number*)vb;
+    return *(int64*)va >= *(int64*)vb;
 }
 
 
 char* solution(long long n, const char* bans_c[], size_t bans_len)
 {
-    number* bans = (number*)malloc(bans_len * sizeof(number));
+    int64* bans = (int64*)malloc(bans_len * sizeof(int64));
     for (int i = 0; i < bans_len; ++i)
     {
         bans[i] = toNumber(bans_c[i]);
     }
 
-    qsort(bans, bans_len, sizeof(number), cmp);
+    qsort(bans, bans_len, sizeof(int64), cmp);
     for (int i = 0;
         i < bans_len && bans[i] <= n;
         ++i, ++n) {

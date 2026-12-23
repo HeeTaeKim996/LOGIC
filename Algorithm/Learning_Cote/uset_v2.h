@@ -1,3 +1,10 @@
+/*
+    그냥 uset_v1(resize, 순회조회, delete 배제) 쓰자. 이렇게까지 할 필요 없다
+*/
+
+
+
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>

@@ -1,23 +1,3 @@
-
-
-/*  ■ 엑셀 넘버링
-    a = 1, z = 26, aa = 26 + 1, zz = 26^2 + 26 aaa = 26^2 + 26 + 1 로, 
-    0 을 나타내는 수으면서도 zz + 1 == aaa, zzz + 1 = aaaa 로 연속한 수가 안성된다.
-
-    공식으로는, 
-    abcd = a * 26^3 + b * 26^2 + c * 26 + d
-    이다.
-
-    string -> num 는 크게 코드를 보다시피 어렵지 않다.
-    
-    하지만 num -> string 에서 주의해야할 게 있는데,
-    %26 으로 구할 때, z == 26 이기에, 26^n + ... _ ? * 26 + z 
-    일시, %26 == 0 이 된다. 이 경우 min 차수는 반드시 z이며, -= 26 을 해줘야 한다.
-    만약 -=26 을 하지 않는다면, 다음(더 높은 차수) 알파벳이 a였다면, b 가 된다.
-*/
-
-
-
 #include <stdio.h>
 #include <stdbool.h>
 #include <stdlib.h>
@@ -25,85 +5,270 @@
 
 
 
+typedef int T;
 
-typedef unsigned long long uint64;
-typedef uint64 number;
-
-
-number toNumber(const char* num)
+typedef struct
 {
-    number mul = 1;
-    for (int i = 0; num[i + 1]; ++i) 
-    {
-        mul *= 26;
-    }
+    T* offset;
+    int cap;
+    int n;
 
-    number out = 0;
-    for (int i = 0; num[i]; ++i)
-    {
-        out += (num[i] - 'a' + 1) * mul;
-        mul /= 26;
-    }
-    
-    return out;
-}
-
-char* toString(number num)
-{
-    number mul = 26;
-    number sum = 26;
-    int n = 1;
-
-    while (true)
-    {
-        if (num <= sum) break;
-
-        mul *= 26;
-        sum += mul;
-        ++n;
-    }
-
-
-    char* out = (char*)malloc((n + 1) * sizeof(char)); 
-    out[n] = 0;
-
-    for (int i = n - 1; i >= 0; --i)
-    {
-        if (num % 26 == 0)
-        {
-            out[i] = 'z';
-            num -= 26;
-        }
-        else
-        {
-            out[i] = (num % 26) + 'a' - 1;
-        }
-
-        num /= 26;
-    }
-
-    return out;
-}
+} oset;
 
 int cmp(const void* va, const void* vb)
 {
-    return *(number*)va >= *(number*)vb;
+    T a = *(T*)va;
+    T b = *(T*)vb;
+
+    if (a == b) return 0;
+    return a > b;
+}
+
+void oset_init(oset* o, int cap)
+{
+    o->offset = (T*)malloc(cap * sizeof(T));
+    o->cap = cap;
+    o->n = 0;
+}
+
+void oset_push_back(oset* o, T val)
+{
+    if (o->n == o->cap)
+    {
+        o->cap *= 2;
+        o->offset = (T*)realloc(o->offset, o->cap * sizeof(T));
+    }
+
+    o->offset[o->n++] = val;
+}
+
+void oset_makeSet(oset* o)
+{
+    if (o->n == 0) return;
+    
+    qsort(o->offset, o->n, sizeof(T), cmp);
+
+    int n = 1;
+    for (int i = 1; i < o->n; ++i)
+    {
+        if (o->offset[i - 1] == o->offset[i]) continue;
+
+        o->offset[n++] = o->offset[i];
+    }
+
+    o->n = n;
 }
 
 
-char* solution(long long n, const char* bans_c[], size_t bans_len) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+typedef char* key;
+typedef unsigned long long Index;
+
+
+#define ALLOC_SIZE (1ULL << (16)) // 2^n 을 전제
+#define MASK ALLOC_SIZE - 1
+
+typedef struct snode
 {
-    number* bans = (number*)malloc(bans_len * sizeof(number));
-    for (int i = 0; i < bans_len; ++i)
+    struct snode* next;
+    key key;
+} snode;
+
+typedef struct
+{
+    snode** offset;
+} uset;
+
+void uset_init(uset* u)
+{
+    u->offset = (snode**)calloc(ALLOC_SIZE, sizeof(snode*));
+
+    if (u->offset == NULL)
     {
-        bans[i] = toNumber(bans_c[i]);
+        printf("!!크기초과!!\n");
+    }
+}
+
+Index getIndex(key k)
+{
+    Index index = 0;
+    
+    for (int i = 0; k[i]; ++i)
+    {
+        index <<= 1;
+        index += (Index)k[i];
     }
 
-    qsort(bans, bans_len, sizeof(number), cmp);
-    for (int i = 0; 
-        i < bans_len && bans[i] <= n; 
-        ++i, ++n) {}
+    return index & MASK;
+}
+
+bool isSame(key a, key b)
+{
+    return strcmp(a, b) == 0;
+}
+
+snode** uset_find(uset* u, key k)
+{
+    Index index = getIndex(k);
+
+    snode** curr = &u->offset[index];
+
+    while (*curr && isSame((*curr)->key, k) == false)
+    {
+        curr = &(*curr)->next;
+    }
+
+    return curr;
+}
+
+bool uset_insert(uset* u, key k)
+{
+    snode** curr = uset_find(u, k);
+    if (*curr != NULL) return false;
+
+    snode* newNode = (snode*)malloc(sizeof(snode));
+    newNode->key = k;
+    newNode->next = NULL;
+    *curr = newNode;
+
+    return true;
+}
 
 
-    return toString(n);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int solution(const char* in_message, int** spoilers, 
+    size_t spoilSize, size_t spoiler_ranges_cols) 
+{
+    int n = strlen(in_message);
+    char* message = (char*)malloc((n + 1) * sizeof(char));
+    memcpy(message, in_message, (n + 1) * sizeof(char));
+
+    oset* o = (oset*)malloc(sizeof(oset));
+    oset_init(o, spoilSize);
+
+    for (int i = 0; i < spoilSize; ++i)
+    {
+        int limit = spoilers[i][0];
+        int curr = spoilers[i][1];
+
+        if (curr == limit && message[curr] == ' ') continue;
+
+        while (true)
+        {
+            int bef = curr - 1;
+            if (bef < 0 || message[bef] == ' ')
+            {
+                oset_push_back(o, curr);
+
+                if (curr - 1 <= limit) break;
+            }
+
+            --curr;
+        }
+    }
+
+    oset_makeSet(o);
+
+    /*for (int i = 0; i < o->n; ++i)
+    {
+        printf("%c(%d), ", message[o->offset[i]], o->offset[i]);
+    }*/
+
+
+    uset* u = (uset*)malloc(sizeof(uset));
+    uset_init(u);
+
+
+    int start = 0;
+    int oIndex = 0;
+
+#define IS_HIDED oIndex < o->n && start == o->offset[oIndex] 
+
+    for (int i = 0; message[i]; ++i)
+    {
+        if (message[i] == ' ')
+        {
+            message[i] = '\0';
+
+            if (IS_HIDED)
+            {
+                ++oIndex;
+
+                //printf("숨겨진 : %s\n", &message[start]);
+            }
+            else
+            {
+                //printf("공개된 : %s\n", &message[start]);
+                uset_insert(u, &message[start]);
+            }
+
+            start = i + 1;
+        }
+    }
+    if (start < n)
+    {
+        if (IS_HIDED)
+        {
+            //printf("숨겨진 : %s\n", &message[start]);
+        }
+        else
+        {
+            //printf("공개된 : %s\n", &message[start]);
+            uset_insert(u, &message[start]);
+        }
+    }
+    
+    int answer = 0;
+    for (int i = 0; i < o->n; ++i)
+    {
+        char* c = &message[o->offset[i]];
+        bool isNew = uset_insert(u, c);
+        if (isNew) ++answer;
+    }
+
+
+    return answer;
 }
