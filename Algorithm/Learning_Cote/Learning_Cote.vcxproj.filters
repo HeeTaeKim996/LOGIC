@@ -294,6 +294,9 @@
     <Text Include="정리.txt">
       <Filter>Source Files\C\6.백트래킹_DP_Greedy</Filter>
     </Text>
+    <Text Include="oset.txt">
+      <Filter>Source Files\C\1.DataStructure\4.set\2.ordered_set</Filter>
+    </Text>
   </ItemGroup>
   <ItemGroup>
     <None Include="실습_큐.text">
@@ -339,9 +342,6 @@
     </ClInclude>
     <ClInclude Include="1.set.h">
       <Filter>Source Files\C\3.set</Filter>
-    </ClInclude>
-    <ClInclude Include="oset.h">
-      <Filter>Source Files\C\1.DataStructure\4.set\2.ordered_set</Filter>
     </ClInclude>
     <ClInclude Include="uset_v1.h">
       <Filter>Source Files\C\1.DataStructure\4.set\1.unordered_set</Filter>

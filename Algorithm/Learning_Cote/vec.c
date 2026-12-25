@@ -5,49 +5,61 @@
 
 typedef int T;
 
-typedef struct Vec
+typedef struct vec
 {
 	T* offset;
-	int top;
-}Vec;
+	int n;
+	int cap;
+}vec;
 
-void vec_init(Vec* vec, int cap)
+void vec_init(vec* v, int cap)
 {
-	vec->offset = (T*)malloc(sizeof(T) * cap);
-	vec->top = -1;
+	v->cap = cap;
+	v->n = 0;
+	v->offset = (T*)malloc(cap * sizeof(T));
 }
 
-T get(Vec* vec, int i)
+
+void vec_push_back(vec* v, T t)
 {
-	return vec->offset[i];
+	if (v->n == v->cap)
+	{
+		v->cap *= 2;
+		v->offset = (T*)realloc(v->offset, v->cap * sizeof(T));
+	}
+
+	v->offset[v->n++] = t;
 }
 
-bool vec_empty(Vec* vec)
+T vec_pop_back(vec* v)
 {
-	return vec->top <= -1;
+	return v->offset[--v->n];
 }
 
-void vec_push_back(Vec* vec, T t)
+
+
+
+int cmp(const void* va, const void* vb)
 {
-	vec->offset[++vec->top] = t;
+	T a = *(T*)va;
+	T b = *(T*)vb;
+
+	if (a < b) return -1;
+	return a > b;
 }
 
-T vec_pop_back(Vec* vec)
+void vec_makeSet(vec* v)
 {
-	return vec->offset[vec->top--];
-}
+	if (v->n == 0) return;
 
-void vec_insert(Vec* vec, int index, T t)
-{
-	memmove(&vec->offset[index+1], &vec->offset[index],
-		sizeof(T) *  (vec->top - index + 1));
-	vec->offset[index] = t;
-	vec->top++;
-}
+	qsort(v->offset, v->n, sizeof(T), cmp);
 
-void vec_erase(Vec* vec, int index)
-{
-	memmove(&vec->offset[index], &vec->offset[index + 1],
-		sizeof(T) * (vec->top - index));
-	vec->top--;
+	int n = 1;
+	for (int i = 1; i < v->n; ++i)
+	{
+		if (v->offset[i - 1] == v->offset[i]) continue;
+
+		v->offset[n++] = v->offset[i];
+	}
+	v->n = n;
 }

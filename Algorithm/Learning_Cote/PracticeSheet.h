@@ -1,62 +1,59 @@
 #include <stdio.h>
 #include <stdbool.h>
 #include <stdlib.h>
-#include <string.h>
 
 
-
-typedef int T;
+typedef int val;
 
 typedef struct
 {
-    T* offset;
-    int cap;
+    val* offset;
     int n;
+    int cap;
+} vec;
 
-} oset;
+void vec_init(vec* v)
+{
+    v->cap = 1;
+    v->n = 0;
+    v->offset = (val*)malloc(v->cap * sizeof(val));
+}
+
+void vec_push_back(vec* v, val va)
+{
+    if (v->cap == v->n)
+    {
+        v->cap *= 2;
+        v->offset = (val*)realloc(v->offset, v->cap * sizeof(val));
+    }
+
+    v->offset[v->n++] = va;
+}
 
 int cmp(const void* va, const void* vb)
 {
-    T a = *(T*)va;
-    T b = *(T*)vb;
+    val a = *(val*)va;
+    val b = *(val*)vb;
 
-    if (a == b) return 0;
+    if (a < b) return -1;
     return a > b;
 }
 
-void oset_init(oset* o, int cap)
+void vec_makeSet(vec* v)
 {
-    o->offset = (T*)malloc(cap * sizeof(T));
-    o->cap = cap;
-    o->n = 0;
-}
+    if (v->n == 0) return;
 
-void oset_push_back(oset* o, T val)
-{
-    if (o->n == o->cap)
-    {
-        o->cap *= 2;
-        o->offset = (T*)realloc(o->offset, o->cap * sizeof(T));
-    }
-
-    o->offset[o->n++] = val;
-}
-
-void oset_makeSet(oset* o)
-{
-    if (o->n == 0) return;
-    
-    qsort(o->offset, o->n, sizeof(T), cmp);
+    qsort(v->offset, v->n, sizeof(val), cmp);
 
     int n = 1;
-    for (int i = 1; i < o->n; ++i)
+    for(int i = 1; i < v->n; ++i)
     {
-        if (o->offset[i - 1] == o->offset[i]) continue;
+        if (v->offset[i - 1] == v->offset[i]) continue;
 
-        o->offset[n++] = o->offset[i];
+        v->offset[n++] = v->offset[i];
     }
 
-    o->n = n;
+    v->n = n;
 }
 
 
@@ -81,194 +78,186 @@ void oset_makeSet(oset* o)
 
 
 
-typedef char* key;
-typedef unsigned long long Index;
 
-
-#define ALLOC_SIZE (1ULL << (16)) // 2^n 을 전제
-#define MASK ALLOC_SIZE - 1
-
-typedef struct snode
+typedef struct Node
 {
-    struct snode* next;
-    key key;
-} snode;
+    int id;
 
-typedef struct
+    struct Node* parent;
+    int rank;
+
+    int nextCount;
+
+    bool isTruable;
+} Node;
+
+Node** nodes;
+
+void node_init(Node* node, int id)
 {
-    snode** offset;
-} uset;
+    node->id = id;
 
-void uset_init(uset* u)
-{
-    u->offset = (snode**)calloc(ALLOC_SIZE, sizeof(snode*));
+    node->parent = NULL;
+    node->rank = 0;
 
-    if (u->offset == NULL)
-    {
-        printf("!!크기초과!!\n");
-    }
+    node->nextCount = 0;
 }
 
-Index getIndex(key k)
+Node* getRoot(Node* node)
 {
-    Index index = 0;
+    if (node->parent == NULL) return node;
+
+    node->parent = getRoot(node->parent);
+
+    return node->parent;
+}
+
+void linkNodes(Node* a, Node* b)
+{
+    ++a->nextCount;
+    ++b->nextCount;
+
+    Node* rootA = getRoot(a);
+    Node* rootB = getRoot(b);
+
+    if (rootA == rootB) return;
+
+    if (rootA->rank > rootB->rank)
+    {
+        rootB->parent = rootA;
+    }
+    else if (rootA->rank < rootB->rank)
+    {
+        rootA->parent = rootB;
+    }
+    else
+    {
+        rootB->parent = rootA;
+        ++rootA->rank;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+int trueCount;
+int falseCount;
+
+void checkGroup(vec* group)
+{
+    int tCount = 0;
+
+    for (int i = 0; i < group->n; ++i)
+    {
+        Node* node = nodes[group->offset[i]];
+        
+        if((node->nextCount - 1 + node->id) % 2 == 0)
+        {
+            ++tCount;
+        }
+    }
+
+
+    if (tCount == group->n - 1) ++trueCount;
+    if (tCount == 1) ++falseCount;
+}
+
+
+
+
+
+
+
+#define NODES_MAX 1000000
+int* solution(int node_ids[], size_t node_ids_len, int** edges, size_t edges_len, 
+    size_t dummy) 
+{
+    nodes = (Node**)calloc(NODES_MAX + 1, sizeof(Node*));
+
     
-    for (int i = 0; k[i]; ++i)
+    for (int i = 0; i < node_ids_len; ++i)
     {
-        index <<= 1;
-        index += (Index)k[i];
+        int id = node_ids[i];
+        nodes[id] = (Node*)malloc(sizeof(Node));
+        node_init(nodes[id], id);
     }
 
-    return index & MASK;
-}
-
-bool isSame(key a, key b)
-{
-    return strcmp(a, b) == 0;
-}
-
-snode** uset_find(uset* u, key k)
-{
-    Index index = getIndex(k);
-
-    snode** curr = &u->offset[index];
-
-    while (*curr && isSame((*curr)->key, k) == false)
+    for (int i = 0; i < edges_len; ++i)
     {
-        curr = &(*curr)->next;
+        Node* a = nodes[edges[i][0]];
+        Node* b = nodes[edges[i][1]];
+
+        linkNodes(a, b);
     }
 
-    return curr;
-}
-
-bool uset_insert(uset* u, key k)
-{
-    snode** curr = uset_find(u, k);
-    if (*curr != NULL) return false;
-
-    snode* newNode = (snode*)malloc(sizeof(snode));
-    newNode->key = k;
-    newNode->next = NULL;
-    *curr = newNode;
-
-    return true;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-int solution(const char* in_message, int** spoilers, 
-    size_t spoilSize, size_t spoiler_ranges_cols) 
-{
-    int n = strlen(in_message);
-    char* message = (char*)malloc((n + 1) * sizeof(char));
-    memcpy(message, in_message, (n + 1) * sizeof(char));
-
-    oset* o = (oset*)malloc(sizeof(oset));
-    oset_init(o, spoilSize);
-
-    for (int i = 0; i < spoilSize; ++i)
-    {
-        int limit = spoilers[i][0];
-        int curr = spoilers[i][1];
-
-        if (curr == limit && message[curr] == ' ') continue;
-
-        while (true)
-        {
-            int bef = curr - 1;
-            if (bef < 0 || message[bef] == ' ')
-            {
-                oset_push_back(o, curr);
-
-                if (curr - 1 <= limit) break;
-            }
-
-            --curr;
-        }
-    }
-
-    oset_makeSet(o);
-
-    /*for (int i = 0; i < o->n; ++i)
-    {
-        printf("%c(%d), ", message[o->offset[i]], o->offset[i]);
-    }*/
-
-
-    uset* u = (uset*)malloc(sizeof(uset));
-    uset_init(u);
-
-
-    int start = 0;
-    int oIndex = 0;
-
-#define IS_HIDED oIndex < o->n && start == o->offset[oIndex] 
-
-    for (int i = 0; message[i]; ++i)
-    {
-        if (message[i] == ' ')
-        {
-            message[i] = '\0';
-
-            if (IS_HIDED)
-            {
-                ++oIndex;
-
-                //printf("숨겨진 : %s\n", &message[start]);
-            }
-            else
-            {
-                //printf("공개된 : %s\n", &message[start]);
-                uset_insert(u, &message[start]);
-            }
-
-            start = i + 1;
-        }
-    }
-    if (start < n)
-    {
-        if (IS_HIDED)
-        {
-            //printf("숨겨진 : %s\n", &message[start]);
-        }
-        else
-        {
-            //printf("공개된 : %s\n", &message[start]);
-            uset_insert(u, &message[start]);
-        }
-    }
     
-    int answer = 0;
-    for (int i = 0; i < o->n; ++i)
+    vec* rootNodes = (vec*)malloc(sizeof(vec));
+    vec_init(rootNodes);
+
+    for (int i = 0; i < node_ids_len; ++i)
     {
-        char* c = &message[o->offset[i]];
-        bool isNew = uset_insert(u, c);
-        if (isNew) ++answer;
+        Node* node = nodes[node_ids[i]];
+
+        vec_push_back(rootNodes, getRoot(node)->id);
+    }
+    vec_makeSet(rootNodes);
+
+
+
+
+    vec** groups = (vec**)calloc(NODES_MAX + 1, sizeof(vec*));
+    for (int i = 0; i < rootNodes->n; ++i)
+    {
+        int rootId = rootNodes->offset[i];
+        groups[rootId] = (vec*)malloc(sizeof(vec));
+        vec_init(groups[rootId]);
     }
 
+    for (int i = 0; i < node_ids_len; ++i)
+    {
+        Node* node = nodes[node_ids[i]];
 
-    return answer;
+        int rootId = getRoot(node)->id;
+        
+        vec_push_back(groups[rootId], node->id);
+    }
+
+    trueCount = 0;
+    falseCount = 0;
+    
+
+
+    for (int i = 0; i < rootNodes->n; ++i)
+    {
+        checkGroup(groups[rootNodes->offset[i]]);
+    }
+
+    int* out = (int*)calloc(2, sizeof(int));
+    out[0] = trueCount;
+    out[1] = falseCount;
+    return out;
 }

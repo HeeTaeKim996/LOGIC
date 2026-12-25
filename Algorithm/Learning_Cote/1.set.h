@@ -45,7 +45,7 @@ void unionNodes(Node* a, Node* b)
 	else
 	{
 		rootB->root = rootA;
-		rootA->rank++;
+		++rootA->rank;
 	}
 }
 

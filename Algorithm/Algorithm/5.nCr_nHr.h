@@ -80,13 +80,14 @@ void nHr(const vector<T>& arr, int r, vector<vector<T>>& ret)
 
 int nCr_count(int n, int r)
 {
-	int ret = 1;
-	for (int i = r; i >= 1; --i)
+	int out = 1;
+	for (int i = n; i > n - r; --i)
 	{
-		ret = ret * (n - r + i) / i;
+        out = out * i			// n, n-1, n-2 .. 
+			/ (n - i + 1);		// 1, 2, 3, .. r
 	}
 
-	return ret;
+	return out;
 }
 
 
