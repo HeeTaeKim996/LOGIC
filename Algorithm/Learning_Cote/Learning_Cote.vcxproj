@@ -175,7 +175,7 @@
     <Text Include="15.DP_정리.txt" />
     <Text Include="16.Greedy정리.txt" />
     <Text Include="2.Kruskal.txt" />
-    <Text Include="map정리.txt" />
+    <Text Include="umap정리.txt" />
     <Text Include="oset.txt" />
     <Text Include="sto 시리즈 정리.txt" />
     <Text Include="summary.txt" />
@@ -186,9 +186,13 @@
     <Text Include="트리_정리.txt" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="3.선인장 숨기기.h" />
     <None Include="실습_큐.text" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="1.뒤에 있는 큰 수 찾기.h" />
+    <ClInclude Include="4.LargestRectangleinHistogram.h" />
+    <ClInclude Include="2.큰수만들기.h" />
     <ClInclude Include="2.bsearch.h" />
     <ClInclude Include="3.gcd_lcm.h" />
     <ClInclude Include="1.set.h" />
@@ -199,7 +203,7 @@
     <ClInclude Include="uset_v1.h" />
     <ClInclude Include="최단거리bfs.h" />
     <ClInclude Include="1.큰수만들기.h" />
-    <ClInclude Include="unordered_map.c" />
+    <ClInclude Include="umap.h" />
     <ClInclude Include="priority_queue.c" />
     <ClInclude Include="1.sort.h" />
     <ClInclude Include="vec.c" />

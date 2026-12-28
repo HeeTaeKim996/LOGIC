@@ -1,263 +1,163 @@
 #include <stdio.h>
-#include <stdbool.h>
 #include <stdlib.h>
+#include <stdbool.h>
+
+typedef unsigned char num;
 
 
-typedef int val;
+typedef struct pos
+{
+    num y;
+    num x;
+} pos;
 
 typedef struct
 {
-    val* offset;
-    int n;
+    pos* offset;
     int cap;
-} vec;
+    int head;
+    int tail;
+} que;
 
-void vec_init(vec* v)
+que* q;
+
+void que_init(que* q, int cap)
 {
-    v->cap = 1;
-    v->n = 0;
-    v->offset = (val*)malloc(v->cap * sizeof(val));
+    q->offset = (pos*)malloc(cap * sizeof(pos));
+    q->cap = cap;
+    q->head = 0;
+    q->tail = 0;
 }
 
-void vec_push_back(vec* v, val va)
+void que_enque(que* q, pos newPos)
 {
-    if (v->cap == v->n)
+    q->offset[q->tail] = newPos;
+    q->tail = (q->tail + 1) % q->cap;
+}
+
+void que_deque(que* q)
+{
+    q->head = (q->head + 1) % q->cap;
+}
+
+pos que_front(que* q)
+{
+    return q->offset[q->head];
+
+}
+
+bool que_empty(que* q)
+{
+    return q->head == q->tail;
+}
+
+
+
+typedef struct
+{
+    int color;
+    bool visited;
+} dot;
+
+dot** dots;
+
+int M;
+int N;
+
+int maxSize;
+
+
+
+
+
+void spoil(num sy, num sx)
+{
+    int scolor = dots[sy][sx].color;
+    int size = 0;
+
+    dots[sy][sx].visited = true;
+    que_enque(q, { sy, sx });
+
+    while (que_empty(q) == false)
     {
-        v->cap *= 2;
-        v->offset = (val*)realloc(v->offset, v->cap * sizeof(val));
-    }
+        pos p = que_front(q);
+        que_deque(q);
 
-    v->offset[v->n++] = va;
-}
+        ++size;
 
-int cmp(const void* va, const void* vb)
-{
-    val a = *(val*)va;
-    val b = *(val*)vb;
+        dot* d = &dots[p.y][p.x];
 
-    if (a < b) return -1;
-    return a > b;
-}
+        static num dirs[4][2] = {
+            {(num)-1, (num)0}, {(num)1, (num)0}, {(num)0, (num)-1}, 
+            {(num)0, (num)1}
+        };
 
-void vec_makeSet(vec* v)
-{
-    if (v->n == 0) return;
-
-    qsort(v->offset, v->n, sizeof(val), cmp);
-
-    int n = 1;
-    for(int i = 1; i < v->n; ++i)
-    {
-        if (v->offset[i - 1] == v->offset[i]) continue;
-
-        v->offset[n++] = v->offset[i];
-    }
-
-    v->n = n;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-typedef struct Node
-{
-    int id;
-
-    struct Node* parent;
-    int rank;
-
-    int nextCount;
-
-    bool isTruable;
-} Node;
-
-Node** nodes;
-
-void node_init(Node* node, int id)
-{
-    node->id = id;
-
-    node->parent = NULL;
-    node->rank = 0;
-
-    node->nextCount = 0;
-}
-
-Node* getRoot(Node* node)
-{
-    if (node->parent == NULL) return node;
-
-    node->parent = getRoot(node->parent);
-
-    return node->parent;
-}
-
-void linkNodes(Node* a, Node* b)
-{
-    ++a->nextCount;
-    ++b->nextCount;
-
-    Node* rootA = getRoot(a);
-    Node* rootB = getRoot(b);
-
-    if (rootA == rootB) return;
-
-    if (rootA->rank > rootB->rank)
-    {
-        rootB->parent = rootA;
-    }
-    else if (rootA->rank < rootB->rank)
-    {
-        rootA->parent = rootB;
-    }
-    else
-    {
-        rootB->parent = rootA;
-        ++rootA->rank;
-    }
-
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-int trueCount;
-int falseCount;
-
-void checkGroup(vec* group)
-{
-    int tCount = 0;
-
-    for (int i = 0; i < group->n; ++i)
-    {
-        Node* node = nodes[group->offset[i]];
-        
-        if((node->nextCount - 1 + node->id) % 2 == 0)
+        for (int i = 0; i < 4; ++i)
         {
-            ++tCount;
+            num newY = p.y + dirs[i][0];
+            num newX = p.x + dirs[i][1];
+            pos np = { newY,  newX};
+            
+            if (np.y < 0 || np.y >= M || np.x < 0 || np.x >= N) continue;
+            
+            dot* nd = &dots[np.y][np.x];
+            if (nd->visited || nd->color != scolor) continue;
+
+            nd->visited = true;
+            que_enque(q, np);
         }
     }
 
 
-    if (tCount == group->n - 1) ++trueCount;
-    if (tCount == 1) ++falseCount;
+    if (size > maxSize) maxSize = size;
 }
 
 
 
-
-
-
-
-#define NODES_MAX 1000000
-int* solution(int node_ids[], size_t node_ids_len, int** edges, size_t edges_len, 
-    size_t dummy) 
+#include <vector>
+using namespace std;
+vector<int> solution(int m, int n, vector<vector<int>> picture) 
 {
-    nodes = (Node**)calloc(NODES_MAX + 1, sizeof(Node*));
+    M = m;
+    N = n;
 
-    
-    for (int i = 0; i < node_ids_len; ++i)
+    dots = (dot**)malloc(M * sizeof(dot*));
+    for (int y = 0; y < M; ++y)
     {
-        int id = node_ids[i];
-        nodes[id] = (Node*)malloc(sizeof(Node));
-        node_init(nodes[id], id);
+        dots[y] = (dot*)malloc(N * sizeof(dot));
+
+        for (int x = 0; x < N; ++x)
+        {
+            dot* d = &dots[y][x];
+            d->color = picture[y][x];
+            d->visited = false;
+        }
     }
 
-    for (int i = 0; i < edges_len; ++i)
-    {
-        Node* a = nodes[edges[i][0]];
-        Node* b = nodes[edges[i][1]];
+    q = (que*)malloc(sizeof(que));
+    que_init(q, M * N);
 
-        linkNodes(a, b);
+
+    int count = 0;
+    maxSize = 0;
+
+
+    for (int y = 0; y < M; ++y)
+    {
+        for (int x = 0; x < N; ++x)
+        {
+            if (dots[y][x].visited == false && dots[y][x].color != 0)
+            {
+                ++count;
+                spoil((num)y, (num)x);
+            }
+        }
     }
 
-    
-    vec* rootNodes = (vec*)malloc(sizeof(vec));
-    vec_init(rootNodes);
-
-    for (int i = 0; i < node_ids_len; ++i)
-    {
-        Node* node = nodes[node_ids[i]];
-
-        vec_push_back(rootNodes, getRoot(node)->id);
-    }
-    vec_makeSet(rootNodes);
 
 
-
-
-    vec** groups = (vec**)calloc(NODES_MAX + 1, sizeof(vec*));
-    for (int i = 0; i < rootNodes->n; ++i)
-    {
-        int rootId = rootNodes->offset[i];
-        groups[rootId] = (vec*)malloc(sizeof(vec));
-        vec_init(groups[rootId]);
-    }
-
-    for (int i = 0; i < node_ids_len; ++i)
-    {
-        Node* node = nodes[node_ids[i]];
-
-        int rootId = getRoot(node)->id;
-        
-        vec_push_back(groups[rootId], node->id);
-    }
-
-    trueCount = 0;
-    falseCount = 0;
-    
-
-
-    for (int i = 0; i < rootNodes->n; ++i)
-    {
-        checkGroup(groups[rootNodes->offset[i]]);
-    }
-
-    int* out = (int*)calloc(2, sizeof(int));
-    out[0] = trueCount;
-    out[1] = falseCount;
-    return out;
+    vector<int> answer(2);
+    answer[0] = count;
+    answer[1] = maxSize;
+    return answer;
 }

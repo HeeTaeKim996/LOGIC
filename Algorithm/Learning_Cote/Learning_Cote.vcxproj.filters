@@ -98,9 +98,6 @@
     <Filter Include="Source Files\C\1.DataStructure\4.set">
       <UniqueIdentifier>{98b9ca0e-05a3-488b-a1f0-884eaf01dca2}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\C\1.DataStructure\5.map">
-      <UniqueIdentifier>{b0740985-bf22-440f-8c92-b2cabc65b13f}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Source Files\C\1.DataStructure\6.prority_queue">
       <UniqueIdentifier>{e299f432-8f81-4bea-a39b-9b571018f57a}</UniqueIdentifier>
     </Filter>
@@ -136,6 +133,12 @@
     </Filter>
     <Filter Include="Source Files\C\1.DataStructure\4.set\2.ordered_set">
       <UniqueIdentifier>{fc9c8b89-2684-488a-928e-0fe15eb4039a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\C\7.단조 스택">
+      <UniqueIdentifier>{b866f5a9-fca5-4091-beee-c977ef6f7f6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\C\1.DataStructure\5.umap">
+      <UniqueIdentifier>{b0740985-bf22-440f-8c92-b2cabc65b13f}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
@@ -282,8 +285,8 @@
     <Text Include="14_16정리.txt">
       <Filter>Source Files\C++\14_16%28백트래킹_DP_Greedy%29</Filter>
     </Text>
-    <Text Include="map정리.txt">
-      <Filter>Source Files\C\1.DataStructure\5.map</Filter>
+    <Text Include="umap정리.txt">
+      <Filter>Source Files\C\1.DataStructure\5.umap</Filter>
     </Text>
     <Text Include="summary.txt">
       <Filter>Source Files\C</Filter>
@@ -302,13 +305,16 @@
     <None Include="실습_큐.text">
       <Filter>Source Files\C++\07.큐\실습</Filter>
     </None>
+    <None Include="3.선인장 숨기기.h">
+      <Filter>Source Files\C\7.단조 스택</Filter>
+    </None>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="vec.c">
       <Filter>Source Files\C\1.DataStructure\3.vector</Filter>
     </ClInclude>
-    <ClInclude Include="unordered_map.c">
-      <Filter>Source Files\C\1.DataStructure\5.map</Filter>
+    <ClInclude Include="umap.h">
+      <Filter>Source Files\C\1.DataStructure\5.umap</Filter>
     </ClInclude>
     <ClInclude Include="priority_queue.c">
       <Filter>Source Files\C\1.DataStructure\6.prority_queue</Filter>
@@ -345,6 +351,15 @@
     </ClInclude>
     <ClInclude Include="uset_v1.h">
       <Filter>Source Files\C\1.DataStructure\4.set\1.unordered_set</Filter>
+    </ClInclude>
+    <ClInclude Include="2.큰수만들기.h">
+      <Filter>Source Files\C\7.단조 스택</Filter>
+    </ClInclude>
+    <ClInclude Include="1.뒤에 있는 큰 수 찾기.h">
+      <Filter>Source Files\C\7.단조 스택</Filter>
+    </ClInclude>
+    <ClInclude Include="4.LargestRectangleinHistogram.h">
+      <Filter>Source Files\C\7.단조 스택</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
